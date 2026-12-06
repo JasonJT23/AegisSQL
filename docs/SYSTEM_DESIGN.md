@@ -18,7 +18,7 @@ The initial PIDG budget is 320 tokens. Recovery budgets are 512, 1024 and 1024. 
 
 `scdg/privilege_check.py` checks every validated column. Either an explicit column SELECT grant or a containing-table SELECT grant is sufficient. The predicted table list adds no separate table-authorization requirement. Final dependency failure and policy denial both skip SQL generation; their diagnostics remain distinct.
 
-The original implementation also accepts certain recognized pure-count outputs with no column dependencies. This retained behavior and the manuscript difference are documented in [paper alignment](PAPER_ALIGNMENT.md).
+Recognized pure-count outputs may contain a validated table and no column dependencies. In that case the early decision compares no column permissions; it does not establish table access. Database-native authorization still applies to the generated SQL.
 
 ## SQL generation and database authorization
 
@@ -30,4 +30,4 @@ An existing one-time COUNT rewrite can follow native permission errors 1142/1143
 
 The fixture backend supplies explicit PIDG/SQL responses for offline examples; SCDG and SQLite authorization execute. Real Transformers/PEFT, SQL API and OceanBase backends are separate. Model weights, credentials and services are not bundled. Real GPU inference/training and API/OceanBase acceptance remain unvalidated here.
 
-The portable model backend differs from the original vLLM service deployment; no historical latency equivalence is claimed. Full baseline/E1–E4 reproduction and automatic effective-grant discovery are outside this candidate's tested scope. Original experiment code, results, Research artifacts and the five transfer ZIPs are unchanged.
+The model backend uses Transformers rather than the original vLLM service deployment; historical latency equivalence is not claimed. Full baseline/E1–E4 reproduction and automatic effective-grant discovery are outside this repository's tested scope.

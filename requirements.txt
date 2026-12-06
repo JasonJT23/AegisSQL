@@ -1,2 +1,9 @@
-
-
+torch==2.10.0
+transformers==4.57.6
+peft==0.20.0
+accelerate==1.14.0
+huggingface-hub>=0.34.0,<1.0
+numpy>=1.26,<3
+requests>=2.32,<3
+PyMySQL>=1.1,<2
+sqlglot==30.17.0

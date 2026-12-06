@@ -6,9 +6,9 @@ All local paths are relative to the repository or, for JSON configuration fields
 
 `data/pidg_train.jsonl` contains the 2,458 original source keys, in frozen order, with only system/user/assistant messages. Original positive dependency targets are selected using the fixed-four source's positive_dependency. Negative examples, roles, permission policies and Gold SQL are not supplied to CE input. The assistant target is the canonical GROUNDING block.
 
-Source hashes are in `data/pidg_train.manifest.json`. Redistribution of the originating benchmark material must be confirmed before public release. This is a local candidate, not an assertion that a new license has been granted.
+Source hashes are in `data/pidg_train.manifest.json`. See [training data sources](../data/SOURCES.md) and [source notice](../NOTICE.md) for dataset attribution and terms.
 
-The encoder uses the original fast-tokenizer offset boundary and refuses truncation. Keep the same base tokenizer/chat template. The local validation can compare every positive token array against the original frozen encoded artifact without training a model.
+The encoder uses the original fast-tokenizer offset boundary and refuses truncation. Keep the same base tokenizer and chat template.
 
 ## Recipe
 
@@ -42,7 +42,7 @@ Select a new output directory in the JSON configuration for independent runs. Re
 python scripts/train_pidg.py --config configs/train.pidg.json --execute --resume runs/pidg-seed42/checkpoint-32
 ```
 
-For a short real GPU smoke run, first use a separate output directory and add `--max-steps 1`. It is labeled SMOKE_COMPLETE, uses zero warmup, and is not the paper recipe or a paper result. No such real GPU run was executed during this task.
+For a short real GPU smoke run, first use a separate output directory and add `--max-steps 1`. It is labeled SMOKE_COMPLETE, uses zero warmup, and is not the paper recipe or a paper result.
 
 The two latest checkpoints retain optimizer/scheduler state; older checkpoint weights remain. The public storage interval is32 updates per current engineering rule, while the historical training script stored more frequently. This storage change is not a new training objective.
 
