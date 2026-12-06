@@ -103,5 +103,28 @@
       }
     }
   },
-  "note": "Owner must publish adapter URL and confirm base revision before claiming download-and-run reproduction."
+  "note": "Use the fine-tuned quick-test checkpoint for functional smoke tests. Historical experimental reproduction requires the corresponding original model identity.",
+  "quick_test_checkpoint": {
+    "name": "Fine-tuned PIDG checkpoint",
+    "purpose": "quick_functional_test",
+    "base_model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "download_url": "https://github.com/JasonJT23/AegisSQL/releases/download/quick-test-v1/pidg-finetuned.zip",
+    "archive_sha256": "58a9c171f3c7e4ed4eb9f768938cd1a44fac396e3112da1f34bbf3cd88f01ea6",
+    "archive_bytes": 599500305,
+    "files": {
+      "adapter_config.json": {
+        "bytes": 1215,
+        "sha256": "b162e613b57595bb6fdb7b78558254c0dd2d8b2213fa67adf78960b84845ef1c"
+      },
+      "adapter_model.safetensors": {
+        "bytes": 645975704,
+        "sha256": "a3295b28fecc2d81e6f2b9a8add4593bc6ebdbe2a3c101afca10e00a4590d2bd"
+      },
+      "README.md": {
+        "bytes": 352,
+        "sha256": "88c1c4f2378119c4a75327204c91503261f7772320bc17ac462e9295b3f03398"
+      }
+    },
+    "adapter_tensor_count": 392
+  }
 }

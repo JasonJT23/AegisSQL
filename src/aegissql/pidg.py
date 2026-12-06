@@ -29,7 +29,7 @@ class LocalPIDG:
         from transformers import AutoTokenizer, AutoModelForCausalLM
         from peft import PeftModel
         if not adapter:
-            raise ValueError("Industrial CE seed42 adapter is required; no base/seed43 fallback")
+            raise ValueError("A fine-tuned PIDG LoRA adapter is required; base-only inference is not supported")
         if device.startswith("cuda"):
             if not os.environ.get("CUDA_VISIBLE_DEVICES") or torch.cuda.device_count() != 1:
                 raise ValueError("Select one GPU explicitly with CUDA_VISIBLE_DEVICES")

@@ -14,9 +14,21 @@ python scripts/download_base.py --revision VERIFIED_COMMIT --output assets/Qwen2
 
 VERIFIED_COMMIT is a placeholder, not an executable revision. The offline examples and tests never invoke this helper.
 
-## PIDG LoRA adapter
+## Fine-tuned quick-test checkpoint
 
-The original PIDG model is CE epoch2 seed42 final, 308 updates over2,458 sources. It is separate from Research seed43 and RoleSFT. Its public download URL is currently unset. Do not invent a URL or substitute another adapter.
+Install the checkpoint provided with the repository release:
+
+```sh
+python scripts/download_checkpoint.py
+```
+
+The helper verifies the release archive and every extracted file against `models/registry.json`, then installs the adapter in `assets/pidg-finetuned/`. Both inference configurations use this directory by default. The base model is downloaded separately. This LoRA checkpoint is intended for simple functional tests, not a claim of reproducing the paper's experimental measurements.
+
+For an offline archive, use `python scripts/download_checkpoint.py --archive /path/to/pidg-finetuned.zip`. Existing matching files are retained; different existing files are not overwritten.
+
+## Historical experimental adapter
+
+The original experimental PIDG adapter is CE epoch2 seed42 final, 308 updates over 2,458 sources. Its public download URL is currently unset. The quick-test checkpoint is a separate testing artifact; do not use a smoke run as evidence of reproducing historical tables.
 
 Place an author-provided original adapter in `assets/pidg-ce-seed42/`, including adapter_model.safetensors and adapter_config.json. Alternatively run the provided training path, record the new model identity and use that output in the inference configuration. Retrained weights are not automatically byte-identical to the historical model.
 

@@ -1,0 +1,9 @@
+name: aegissql-review
+services:
+  oceanbase:
+    image: oceanbase/oceanbase-ce:latest
+    environment:
+      MODE: MINI
+      OB_TENANT_PASSWORD: ${OB_TENANT_PASSWORD:?Set OB_TENANT_PASSWORD before starting OceanBase}
+    ports:
+      - "127.0.0.1:2881:2881"

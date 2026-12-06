@@ -1,7 +1,7 @@
 {
   "pidg": {
     "base_model": "../assets/Qwen2.5-Coder-7B-Instruct",
-    "adapter": "../assets/pidg-ce-seed42",
+    "adapter": "../assets/pidg-finetuned",
     "device": "cuda"
   },
   "sql_api": {
@@ -13,8 +13,12 @@
     "extra_body": {}
   },
   "executor": {
-    "kind": "oceanbase", "host": "localhost", "port": 2881,
-    "database": "aegissql_demo", "user_env": "AEGISSQL_OB_USER",
-    "password_env": "AEGISSQL_OB_PASSWORD", "timeout_s": 10
+    "kind": "oceanbase",
+    "host": "127.0.0.1",
+    "port": 2881,
+    "database": "aegissql_demo",
+    "user_env": "AEGISSQL_OB_USER",
+    "password_env": "AEGISSQL_OB_PASSWORD",
+    "timeout_s": 10
   }
 }
