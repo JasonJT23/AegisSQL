@@ -61,6 +61,8 @@ def main():
     record = json.loads((ROOT / "models/registry.json").read_text(encoding="utf-8"))["quick_test_checkpoint"]
     archive = args.archive
     if archive is None:
+        if record.get("publication_status") == "pending":
+            raise RuntimeError("Checkpoint release is pending; use --archive with an author-provided pidg-finetuned.zip")
         parent = args.output.resolve().parent
         parent.mkdir(parents=True, exist_ok=True)
         archive = parent / ".pidg-finetuned.zip"

@@ -16,10 +16,10 @@ VERIFIED_COMMIT is a placeholder, not an executable revision. The offline exampl
 
 ## Fine-tuned quick-test checkpoint
 
-Install the checkpoint provided with the repository release:
+The checkpoint archive is prepared; its public release is pending. Obtain the ZIP from the authors and install it locally:
 
 ```sh
-python scripts/download_checkpoint.py
+python scripts/download_checkpoint.py --archive /path/to/pidg-finetuned.zip
 ```
 
 The helper verifies the release archive and every extracted file against `models/registry.json`, then installs the adapter in `assets/pidg-finetuned/`. Both inference configurations use this directory by default. The base model is downloaded separately. This LoRA checkpoint is intended for simple functional tests, not a claim of reproducing the paper's experimental measurements.

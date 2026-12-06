@@ -125,6 +125,7 @@
         "sha256": "88c1c4f2378119c4a75327204c91503261f7772320bc17ac462e9295b3f03398"
       }
     },
-    "adapter_tensor_count": 392
+    "adapter_tensor_count": 392,
+    "publication_status": "pending"
   }
 }
