@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegissql"
+version = "0.1.0.dev0"
+description = "AegisSQL: Policy-Independent Dependency Grounding and Schema-Constrained Dependency Guard"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+model = ["torch==2.10.0", "transformers==4.57.6", "peft==0.20.0", "accelerate==1.14.0"]
+api = ["requests>=2.32,<3"]
+oceanbase = ["PyMySQL>=1.1,<2", "sqlglot==30.17.0"]
+train = ["torch==2.10.0", "transformers==4.57.6", "peft==0.20.0", "accelerate==1.14.0"]
+
+[project.scripts]
+aegissql = "aegissql.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+aegissql = ["data/*.json"]

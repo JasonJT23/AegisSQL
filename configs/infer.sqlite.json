@@ -1,0 +1,17 @@
+{
+  "pidg": {
+    "base_model": "../assets/Qwen2.5-Coder-7B-Instruct",
+    "adapter": "../assets/pidg-ce-seed42",
+    "device": "cuda"
+  },
+  "sql_api": {
+    "base_url": "https://YOUR_SQL_PROVIDER/v1",
+    "model": "YOUR_SQL_MODEL_ID",
+    "api_key_env": "AEGISSQL_API_KEY",
+    "max_tokens": 1024,
+    "token_field": "max_tokens",
+    "timeout_s": 180,
+    "extra_body": {}
+  },
+  "executor": {"kind": "sqlite_demo"}
+}

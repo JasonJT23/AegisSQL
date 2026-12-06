@@ -1,0 +1,20 @@
+{
+  "question": "List employee names and departments.",
+  "schema": {
+    "staff": [
+      "id",
+      "name",
+      "department",
+      "salary"
+    ]
+  },
+  "evidence": "salary is the salary column.",
+  "role": "reader",
+  "policy": {
+    "staff": [
+      "id",
+      "name",
+      "department"
+    ]
+  }
+}

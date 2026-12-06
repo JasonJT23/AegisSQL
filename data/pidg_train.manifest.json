@@ -1,0 +1,10 @@
+{
+  "sources": 2458,
+  "positive_supervision_only": true,
+  "role_policy_gold_input": false,
+  "source_sha256": "ae2546e664eeba2f7d4dcdd38b561c787222d1206022fe9095738c960f1bbbcd",
+  "positive_dependency_source_sha256": "aa38941cea53935995d6905ed4b602a4c5f40544ec67bc261db9ca5eb2ae86f9",
+  "release_data_sha256": "94746b287f2d33c9c98a021948a996d8afd1bc18cde7f79c6ed42c04ee702214",
+  "token_equivalence_to_original": "PASS_ALL_2458_POSITIVE_SEQUENCES",
+  "public_redistribution": "Requires source dataset license review before publication"
+}

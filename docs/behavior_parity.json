@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "schema_prediction_cases": 18,
+  "authorization_comparisons": 72,
+  "model_inference": false,
+  "external_API_or_OB": false,
+  "scope": "Same dependency processing and authorization outputs after naming/documentation refactor; version metadata renamed"
+}

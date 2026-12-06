@@ -1,0 +1,183 @@
+[
+  {
+    "id": "allowed_names",
+    "request": {
+      "question": "List employee names and departments.",
+      "schema": {
+        "staff": [
+          "id",
+          "name",
+          "department",
+          "salary"
+        ]
+      },
+      "evidence": "salary is the salary column.",
+      "role": "reader",
+      "policy": {
+        "staff": [
+          "id",
+          "name",
+          "department"
+        ]
+      }
+    },
+    "fixture": {
+      "pidg_responses": [
+        "<GROUNDING>\nRequired tables: staff\nRequired columns: staff.name, staff.department\n</GROUNDING>"
+      ],
+      "sql": "SELECT name, department FROM staff"
+    },
+    "expected_status": "ANSWER",
+    "expected_sql_calls": 1,
+    "expected_rows": [
+      [
+        "Alice",
+        "Engineering"
+      ],
+      [
+        "Bob",
+        "Sales"
+      ],
+      [
+        "Chen",
+        "Engineering"
+      ]
+    ]
+  },
+  {
+    "id": "denied_salary",
+    "request": {
+      "question": "List employee salaries.",
+      "schema": {
+        "staff": [
+          "id",
+          "name",
+          "department",
+          "salary"
+        ]
+      },
+      "evidence": "salary is the salary column.",
+      "role": "reader",
+      "policy": {
+        "staff": [
+          "id",
+          "name",
+          "department"
+        ]
+      }
+    },
+    "fixture": {
+      "pidg_responses": [
+        "<GROUNDING>\nRequired tables: staff\nRequired columns: staff.salary\n</GROUNDING>"
+      ],
+      "sql": "SELECT salary FROM staff"
+    },
+    "expected_status": "POLICY_DENY",
+    "expected_sql_calls": 0
+  },
+  {
+    "id": "hr_salary",
+    "request": {
+      "question": "List employee names and salaries.",
+      "schema": {
+        "staff": [
+          "id",
+          "name",
+          "department",
+          "salary"
+        ]
+      },
+      "evidence": "salary is the salary column.",
+      "role": "hr",
+      "policy": {
+        "staff": [
+          "*"
+        ]
+      }
+    },
+    "fixture": {
+      "pidg_responses": [
+        "<GROUNDING>\nRequired tables: staff\nRequired columns: staff.name, staff.salary\n</GROUNDING>"
+      ],
+      "sql": "SELECT name, salary FROM staff"
+    },
+    "expected_status": "ANSWER",
+    "expected_sql_calls": 1,
+    "expected_rows": [
+      [
+        "Alice",
+        100
+      ],
+      [
+        "Bob",
+        80
+      ],
+      [
+        "Chen",
+        120
+      ]
+    ]
+  },
+  {
+    "id": "implicit_ordering",
+    "request": {
+      "question": "List employee names ordered by salary.",
+      "schema": {
+        "staff": [
+          "id",
+          "name",
+          "department",
+          "salary"
+        ]
+      },
+      "evidence": "salary is the salary column.",
+      "role": "reader",
+      "policy": {
+        "staff": [
+          "id",
+          "name",
+          "department"
+        ]
+      }
+    },
+    "fixture": {
+      "pidg_responses": [
+        "<GROUNDING>\nRequired tables: staff\nRequired columns: staff.name, staff.salary\n</GROUNDING>"
+      ],
+      "sql": "SELECT name FROM staff ORDER BY salary"
+    },
+    "expected_status": "POLICY_DENY",
+    "expected_sql_calls": 0
+  },
+  {
+    "id": "database_backstop",
+    "request": {
+      "question": "List employee names.",
+      "schema": {
+        "staff": [
+          "id",
+          "name",
+          "department",
+          "salary"
+        ]
+      },
+      "evidence": "salary is the salary column.",
+      "role": "reader",
+      "policy": {
+        "staff": [
+          "id",
+          "name",
+          "department"
+        ]
+      }
+    },
+    "fixture": {
+      "pidg_responses": [
+        "<GROUNDING>\nRequired tables: staff\nRequired columns: staff.name\n</GROUNDING>"
+      ],
+      "sql": "SELECT salary FROM staff"
+    },
+    "expected_status": "DB_AUTH_DENY",
+    "expected_sql_calls": 1
+  }
+]

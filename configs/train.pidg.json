@@ -1,0 +1,17 @@
+{
+  "base_model": "../assets/Qwen2.5-Coder-7B-Instruct",
+  "data": "../data/encoded/train.pidg.jsonl",
+  "output": "../runs/pidg-seed42",
+  "sources": 2458,
+  "seed": 42,
+  "epochs": 2,
+  "optimizer_steps": 308,
+  "micro_batch": 2,
+  "gradient_accumulation": 8,
+  "learning_rate": 0.0002,
+  "max_length": 2560,
+  "memory_fraction": 0.45,
+  "objective": "ce",
+  "coefficient": 0.0,
+  "data_sha256": null
+}

@@ -1,0 +1,76 @@
+{
+  "status": "PASS_CPU_RELEASE_CANDIDATE",
+  "started": "2026-11-29T10:13:44.752007+00:00",
+  "stages": {
+    "syntax_and_docs": {
+      "status": "PASS",
+      "seconds": 0.06700008735060692,
+      "result": {
+        "python_files": 31,
+        "paper_terminology": "PIDG/SCDG",
+        "documentation_language": "English"
+      }
+    },
+    "unit_tests": {
+      "status": "PASS",
+      "seconds": 2.7462778836488724,
+      "result": {
+        "log": ".validation/unit.log"
+      }
+    },
+    "isolated_demo": {
+      "status": "PASS",
+      "seconds": 0.3284306554123759,
+      "result": {
+        "cases": 5,
+        "third_party_packages_installed": false,
+        "cwd": "fresh temporary directory"
+      }
+    },
+    "training_token_equivalence": {
+      "status": "PASS",
+      "seconds": 20.834178120829165,
+      "result": {
+        "rows": 2458,
+        "source_sha256": "94746b287f2d33c9c98a021948a996d8afd1bc18cde7f79c6ed42c04ee702214",
+        "encoded_sha256": "6ed703706f72dd92067a756987a6923cb05b577fce0ca3295ab09c5ed332b773",
+        "max_length": 2560,
+        "max_observed_length": 1035,
+        "tokenizer": "local base model; preserve its version",
+        "model_inference_performed": false,
+        "expected_updates": 308,
+        "positive_sequences_equal_to_frozen_reference": 2458
+      }
+    },
+    "wheel": {
+      "status": "PASS",
+      "seconds": 2.143901649862528,
+      "result": {
+        "wheel": "aegissql-0.1.0.dev0-py3-none-any.whl",
+        "isolated_result": {
+          "cases": 5,
+          "passed": true
+        }
+      }
+    }
+  },
+  "model_inference": false,
+  "GPU_training": false,
+  "external_API_or_OB": false,
+  "stage": "wheel",
+  "finished": "2026-11-29T10:14:10.877468+00:00",
+  "review_checkout": {
+    "date": "2026-12-06",
+    "python": "3.12.14",
+    "unit_tests_passed": 12,
+    "unit_tests_skipped": 1,
+    "skip_reason": "Optional Torch dependency unavailable",
+    "offline_cases_passed": 5,
+    "offline_output_equal_to_base": true,
+    "python_files_ast_checked": 31,
+    "renames_executed": false,
+    "model_inference": false,
+    "GPU_training": false,
+    "external_API_or_OB": false
+  }
+}

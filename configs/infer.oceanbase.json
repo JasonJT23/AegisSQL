@@ -1,0 +1,20 @@
+{
+  "pidg": {
+    "base_model": "../assets/Qwen2.5-Coder-7B-Instruct",
+    "adapter": "../assets/pidg-ce-seed42",
+    "device": "cuda"
+  },
+  "sql_api": {
+    "base_url": "https://YOUR_SQL_PROVIDER/v1",
+    "model": "YOUR_SQL_MODEL_ID",
+    "api_key_env": "AEGISSQL_API_KEY",
+    "max_tokens": 1024,
+    "token_field": "max_tokens",
+    "extra_body": {}
+  },
+  "executor": {
+    "kind": "oceanbase", "host": "localhost", "port": 2881,
+    "database": "aegissql_demo", "user_env": "AEGISSQL_OB_USER",
+    "password_env": "AEGISSQL_OB_PASSWORD", "timeout_s": 10
+  }
+}
