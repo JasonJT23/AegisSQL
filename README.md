@@ -55,7 +55,7 @@ PIDG training has 2,458 examples in `data/pidg_train.jsonl`.
 
 ## Quick Start
 
-Use a **local OceanBase container**, a **fine-tuned PIDG checkpoint**, and your SQL API. First verify database permissions without a model, then run the full request path.
+The workflow of our AegisSQL is as follows.
 
 ```text
 Question + full schema -> PIDG -> SCDG
