@@ -71,6 +71,7 @@ Question + full schema -> PIDG -> SCDG
                             Native authorization + result
 ```
 
+
 ### 1. Install dependencies
 
 Use Python 3.10 or later. The commands below use Bash on Linux. PIDG inference requires a CUDA GPU and a compatible PyTorch build. Install Docker Engine with the Docker Compose plugin to run the OceanBase example in Step 2.
