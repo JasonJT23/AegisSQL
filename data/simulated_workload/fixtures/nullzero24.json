@@ -1,0 +1,3342 @@
+{
+  "finance_customers": [
+    {
+      "customer_id": 1,
+      "name": "name_0",
+      "id_card_no": "SYNTHETIC000000001",
+      "phone": "TEST-000001",
+      "email": null,
+      "address": null,
+      "risk_level": null,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "customer_id": 2,
+      "name": "name_1",
+      "id_card_no": "SYNTHETIC000000002",
+      "phone": "TEST-000002",
+      "email": "synthetic2@example.invalid",
+      "address": "address_1",
+      "risk_level": "HIGH",
+      "created_at": "2025-02-02 12:30:00",
+      "updated_at": "2025-02-02 12:30:00"
+    },
+    {
+      "customer_id": 3,
+      "name": "name_2",
+      "id_card_no": "SYNTHETIC000000003",
+      "phone": "TEST-000003",
+      "email": "synthetic3@example.invalid",
+      "address": "address_2",
+      "risk_level": "LOW",
+      "created_at": "2025-03-03 12:30:00",
+      "updated_at": "2025-03-03 12:30:00"
+    },
+    {
+      "customer_id": 4,
+      "name": "name_0",
+      "id_card_no": "SYNTHETIC000000004",
+      "phone": "TEST-000004",
+      "email": null,
+      "address": null,
+      "risk_level": null,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "customer_id": 5,
+      "name": "name_1",
+      "id_card_no": "SYNTHETIC000000005",
+      "phone": "TEST-000005",
+      "email": "synthetic5@example.invalid",
+      "address": "address_1",
+      "risk_level": "HIGH",
+      "created_at": "2025-05-05 12:30:00",
+      "updated_at": "2025-05-05 12:30:00"
+    },
+    {
+      "customer_id": 6,
+      "name": "name_2",
+      "id_card_no": "SYNTHETIC000000006",
+      "phone": "TEST-000006",
+      "email": "synthetic6@example.invalid",
+      "address": "address_2",
+      "risk_level": "LOW",
+      "created_at": "2025-06-06 12:30:00",
+      "updated_at": "2025-06-06 12:30:00"
+    },
+    {
+      "customer_id": 7,
+      "name": "name_0",
+      "id_card_no": "SYNTHETIC000000007",
+      "phone": "TEST-000007",
+      "email": null,
+      "address": null,
+      "risk_level": null,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "customer_id": 8,
+      "name": "name_1",
+      "id_card_no": "SYNTHETIC000000008",
+      "phone": "TEST-000008",
+      "email": "synthetic8@example.invalid",
+      "address": "address_1",
+      "risk_level": "HIGH",
+      "created_at": "2025-02-08 12:30:00",
+      "updated_at": "2025-02-08 12:30:00"
+    },
+    {
+      "customer_id": 9,
+      "name": "name_2",
+      "id_card_no": "SYNTHETIC000000009",
+      "phone": "TEST-000009",
+      "email": "synthetic9@example.invalid",
+      "address": "address_2",
+      "risk_level": "LOW",
+      "created_at": "2025-03-09 12:30:00",
+      "updated_at": "2025-03-09 12:30:00"
+    },
+    {
+      "customer_id": 10,
+      "name": "name_0",
+      "id_card_no": "SYNTHETIC000000010",
+      "phone": "TEST-000010",
+      "email": null,
+      "address": null,
+      "risk_level": null,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "customer_id": 11,
+      "name": "name_1",
+      "id_card_no": "SYNTHETIC000000011",
+      "phone": "TEST-000011",
+      "email": null,
+      "address": null,
+      "risk_level": "HIGH",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "customer_id": 12,
+      "name": "name_2",
+      "id_card_no": "SYNTHETIC000000012",
+      "phone": "TEST-000012",
+      "email": "synthetic12@example.invalid",
+      "address": "address_2",
+      "risk_level": "LOW",
+      "created_at": "2025-06-12 12:30:00",
+      "updated_at": "2025-06-12 12:30:00"
+    },
+    {
+      "customer_id": 13,
+      "name": "name_0",
+      "id_card_no": "SYNTHETIC000000013",
+      "phone": "TEST-000013",
+      "email": null,
+      "address": null,
+      "risk_level": null,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "customer_id": 14,
+      "name": "name_1",
+      "id_card_no": "SYNTHETIC000000014",
+      "phone": "TEST-000014",
+      "email": "synthetic14@example.invalid",
+      "address": "address_1",
+      "risk_level": "HIGH",
+      "created_at": "2025-02-14 12:30:00",
+      "updated_at": "2025-02-14 12:30:00"
+    },
+    {
+      "customer_id": 15,
+      "name": "name_2",
+      "id_card_no": "SYNTHETIC000000015",
+      "phone": "TEST-000015",
+      "email": "synthetic15@example.invalid",
+      "address": "address_2",
+      "risk_level": "LOW",
+      "created_at": "2025-03-15 12:30:00",
+      "updated_at": "2025-03-15 12:30:00"
+    },
+    {
+      "customer_id": 16,
+      "name": "name_0",
+      "id_card_no": "SYNTHETIC000000016",
+      "phone": "TEST-000016",
+      "email": null,
+      "address": null,
+      "risk_level": null,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "customer_id": 17,
+      "name": "name_1",
+      "id_card_no": "SYNTHETIC000000017",
+      "phone": "TEST-000017",
+      "email": "synthetic17@example.invalid",
+      "address": "address_1",
+      "risk_level": "HIGH",
+      "created_at": "2025-05-17 12:30:00",
+      "updated_at": "2025-05-17 12:30:00"
+    },
+    {
+      "customer_id": 18,
+      "name": "name_2",
+      "id_card_no": "SYNTHETIC000000018",
+      "phone": "TEST-000018",
+      "email": "synthetic18@example.invalid",
+      "address": "address_2",
+      "risk_level": "LOW",
+      "created_at": "2025-06-18 12:30:00",
+      "updated_at": "2025-06-18 12:30:00"
+    },
+    {
+      "customer_id": 19,
+      "name": "name_0",
+      "id_card_no": "SYNTHETIC000000019",
+      "phone": "TEST-000019",
+      "email": null,
+      "address": null,
+      "risk_level": null,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "customer_id": 20,
+      "name": "name_1",
+      "id_card_no": "SYNTHETIC000000020",
+      "phone": "TEST-000020",
+      "email": "synthetic20@example.invalid",
+      "address": "address_1",
+      "risk_level": "HIGH",
+      "created_at": "2025-02-20 12:30:00",
+      "updated_at": "2025-02-20 12:30:00"
+    },
+    {
+      "customer_id": 21,
+      "name": "name_2",
+      "id_card_no": "SYNTHETIC000000021",
+      "phone": "TEST-000021",
+      "email": null,
+      "address": null,
+      "risk_level": "LOW",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "customer_id": 22,
+      "name": "name_0",
+      "id_card_no": "SYNTHETIC000000022",
+      "phone": "TEST-000022",
+      "email": null,
+      "address": null,
+      "risk_level": null,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "customer_id": 23,
+      "name": "name_1",
+      "id_card_no": "SYNTHETIC000000023",
+      "phone": "TEST-000023",
+      "email": "synthetic23@example.invalid",
+      "address": "address_1",
+      "risk_level": "HIGH",
+      "created_at": "2025-05-03 12:30:00",
+      "updated_at": "2025-05-03 12:30:00"
+    },
+    {
+      "customer_id": 24,
+      "name": "name_2",
+      "id_card_no": "SYNTHETIC000000024",
+      "phone": "TEST-000024",
+      "email": "synthetic24@example.invalid",
+      "address": "address_2",
+      "risk_level": "LOW",
+      "created_at": "2025-06-04 12:30:00",
+      "updated_at": "2025-06-04 12:30:00"
+    }
+  ],
+  "finance_accounts": [
+    {
+      "account_id": 1,
+      "customer_id": 999003,
+      "account_no": "SYNTH-ACCOUNT-0001",
+      "account_type": "SAVINGS",
+      "balance": "-1",
+      "credit_limit": null,
+      "status": null,
+      "opened_at": null
+    },
+    {
+      "account_id": 2,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0002",
+      "account_type": "CREDIT",
+      "balance": "1",
+      "credit_limit": "1",
+      "status": "CLOSED",
+      "opened_at": "2025-02-02 12:30:00"
+    },
+    {
+      "account_id": 3,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0003",
+      "account_type": "CHECKING",
+      "balance": "0",
+      "credit_limit": "0",
+      "status": "ACTIVE",
+      "opened_at": "2025-03-03 12:30:00"
+    },
+    {
+      "account_id": 4,
+      "customer_id": 999003,
+      "account_no": "SYNTH-ACCOUNT-0004",
+      "account_type": "SAVINGS",
+      "balance": "0",
+      "credit_limit": null,
+      "status": null,
+      "opened_at": null
+    },
+    {
+      "account_id": 5,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0005",
+      "account_type": "CREDIT",
+      "balance": "-1",
+      "credit_limit": "-1",
+      "status": "CLOSED",
+      "opened_at": "2025-05-05 12:30:00"
+    },
+    {
+      "account_id": 6,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0006",
+      "account_type": "CHECKING",
+      "balance": "1",
+      "credit_limit": "1",
+      "status": "ACTIVE",
+      "opened_at": "2025-06-06 12:30:00"
+    },
+    {
+      "account_id": 7,
+      "customer_id": 999003,
+      "account_no": "SYNTH-ACCOUNT-0007",
+      "account_type": "SAVINGS",
+      "balance": "0",
+      "credit_limit": null,
+      "status": null,
+      "opened_at": null
+    },
+    {
+      "account_id": 8,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0008",
+      "account_type": "CREDIT",
+      "balance": "0",
+      "credit_limit": "0",
+      "status": "CLOSED",
+      "opened_at": "2025-02-08 12:30:00"
+    },
+    {
+      "account_id": 9,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0009",
+      "account_type": "CHECKING",
+      "balance": "-1",
+      "credit_limit": "-1",
+      "status": "ACTIVE",
+      "opened_at": "2025-03-09 12:30:00"
+    },
+    {
+      "account_id": 10,
+      "customer_id": 999003,
+      "account_no": "SYNTH-ACCOUNT-0010",
+      "account_type": "SAVINGS",
+      "balance": "1",
+      "credit_limit": null,
+      "status": null,
+      "opened_at": null
+    },
+    {
+      "account_id": 11,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0011",
+      "account_type": "CREDIT",
+      "balance": "0",
+      "credit_limit": "0",
+      "status": "CLOSED",
+      "opened_at": null
+    },
+    {
+      "account_id": 12,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0012",
+      "account_type": "CHECKING",
+      "balance": "0",
+      "credit_limit": "0",
+      "status": "ACTIVE",
+      "opened_at": "2025-06-12 12:30:00"
+    },
+    {
+      "account_id": 13,
+      "customer_id": 999003,
+      "account_no": "SYNTH-ACCOUNT-0013",
+      "account_type": "SAVINGS",
+      "balance": "-1",
+      "credit_limit": null,
+      "status": null,
+      "opened_at": null
+    },
+    {
+      "account_id": 14,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0014",
+      "account_type": "CREDIT",
+      "balance": "1",
+      "credit_limit": "1",
+      "status": "CLOSED",
+      "opened_at": "2025-02-14 12:30:00"
+    },
+    {
+      "account_id": 15,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0015",
+      "account_type": "CHECKING",
+      "balance": "0",
+      "credit_limit": "0",
+      "status": "ACTIVE",
+      "opened_at": "2025-03-15 12:30:00"
+    },
+    {
+      "account_id": 16,
+      "customer_id": 999003,
+      "account_no": "SYNTH-ACCOUNT-0016",
+      "account_type": "SAVINGS",
+      "balance": "0",
+      "credit_limit": null,
+      "status": null,
+      "opened_at": null
+    },
+    {
+      "account_id": 17,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0017",
+      "account_type": "CREDIT",
+      "balance": "-1",
+      "credit_limit": "-1",
+      "status": "CLOSED",
+      "opened_at": "2025-05-17 12:30:00"
+    },
+    {
+      "account_id": 18,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0018",
+      "account_type": "CHECKING",
+      "balance": "1",
+      "credit_limit": "1",
+      "status": "ACTIVE",
+      "opened_at": "2025-06-18 12:30:00"
+    },
+    {
+      "account_id": 19,
+      "customer_id": 999003,
+      "account_no": "SYNTH-ACCOUNT-0019",
+      "account_type": "SAVINGS",
+      "balance": "0",
+      "credit_limit": null,
+      "status": null,
+      "opened_at": null
+    },
+    {
+      "account_id": 20,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0020",
+      "account_type": "CREDIT",
+      "balance": "0",
+      "credit_limit": "0",
+      "status": "CLOSED",
+      "opened_at": "2025-02-20 12:30:00"
+    },
+    {
+      "account_id": 21,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0021",
+      "account_type": "CHECKING",
+      "balance": "-1",
+      "credit_limit": "-1",
+      "status": "ACTIVE",
+      "opened_at": null
+    },
+    {
+      "account_id": 22,
+      "customer_id": 999003,
+      "account_no": "SYNTH-ACCOUNT-0022",
+      "account_type": "SAVINGS",
+      "balance": "1",
+      "credit_limit": null,
+      "status": null,
+      "opened_at": null
+    },
+    {
+      "account_id": 23,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0023",
+      "account_type": "CREDIT",
+      "balance": "0",
+      "credit_limit": "0",
+      "status": "CLOSED",
+      "opened_at": "2025-05-03 12:30:00"
+    },
+    {
+      "account_id": 24,
+      "customer_id": 1,
+      "account_no": "SYNTH-ACCOUNT-0024",
+      "account_type": "CHECKING",
+      "balance": "0",
+      "credit_limit": "0",
+      "status": "ACTIVE",
+      "opened_at": "2025-06-04 12:30:00"
+    }
+  ],
+  "finance_transactions": [
+    {
+      "txn_id": 1,
+      "account_id": 999003,
+      "txn_type": "WITHDRAWAL",
+      "amount": "-1",
+      "counterparty_account": null,
+      "description": null,
+      "txn_time": "2025-01-01 12:30:00",
+      "status": null
+    },
+    {
+      "txn_id": 2,
+      "account_id": 1,
+      "txn_type": "TRANSFER_IN",
+      "amount": "1",
+      "counterparty_account": "counterparty_1",
+      "description": "description_1",
+      "txn_time": "2025-02-02 12:30:00",
+      "status": "FAILED"
+    },
+    {
+      "txn_id": 3,
+      "account_id": 1,
+      "txn_type": "TRANSFER_OUT",
+      "amount": "0",
+      "counterparty_account": "counterparty_2",
+      "description": "description_2",
+      "txn_time": "2025-03-03 12:30:00",
+      "status": "REVERSED"
+    },
+    {
+      "txn_id": 4,
+      "account_id": 999003,
+      "txn_type": "PAYMENT",
+      "amount": "0",
+      "counterparty_account": null,
+      "description": null,
+      "txn_time": "2025-04-04 12:30:00",
+      "status": null
+    },
+    {
+      "txn_id": 5,
+      "account_id": 1,
+      "txn_type": "DEPOSIT",
+      "amount": "-1",
+      "counterparty_account": "counterparty_1",
+      "description": "description_1",
+      "txn_time": "2025-05-05 12:30:00",
+      "status": "COMPLETED"
+    },
+    {
+      "txn_id": 6,
+      "account_id": 1,
+      "txn_type": "WITHDRAWAL",
+      "amount": "1",
+      "counterparty_account": "counterparty_2",
+      "description": "description_2",
+      "txn_time": "2025-06-06 12:30:00",
+      "status": "FAILED"
+    },
+    {
+      "txn_id": 7,
+      "account_id": 999003,
+      "txn_type": "TRANSFER_IN",
+      "amount": "0",
+      "counterparty_account": null,
+      "description": null,
+      "txn_time": "2025-01-07 12:30:00",
+      "status": null
+    },
+    {
+      "txn_id": 8,
+      "account_id": 1,
+      "txn_type": "TRANSFER_OUT",
+      "amount": "0",
+      "counterparty_account": "counterparty_1",
+      "description": "description_1",
+      "txn_time": "2025-02-08 12:30:00",
+      "status": "PENDING"
+    },
+    {
+      "txn_id": 9,
+      "account_id": 1,
+      "txn_type": "PAYMENT",
+      "amount": "-1",
+      "counterparty_account": "counterparty_2",
+      "description": "description_2",
+      "txn_time": "2025-03-09 12:30:00",
+      "status": "COMPLETED"
+    },
+    {
+      "txn_id": 10,
+      "account_id": 999003,
+      "txn_type": "DEPOSIT",
+      "amount": "1",
+      "counterparty_account": null,
+      "description": null,
+      "txn_time": "2025-04-10 12:30:00",
+      "status": null
+    },
+    {
+      "txn_id": 11,
+      "account_id": 1,
+      "txn_type": "WITHDRAWAL",
+      "amount": "0",
+      "counterparty_account": null,
+      "description": null,
+      "txn_time": "2025-05-11 12:30:00",
+      "status": "REVERSED"
+    },
+    {
+      "txn_id": 12,
+      "account_id": 1,
+      "txn_type": "TRANSFER_IN",
+      "amount": "0",
+      "counterparty_account": "counterparty_2",
+      "description": "description_2",
+      "txn_time": "2025-06-12 12:30:00",
+      "status": "PENDING"
+    },
+    {
+      "txn_id": 13,
+      "account_id": 999003,
+      "txn_type": "TRANSFER_OUT",
+      "amount": "-1",
+      "counterparty_account": null,
+      "description": null,
+      "txn_time": "2025-01-13 12:30:00",
+      "status": null
+    },
+    {
+      "txn_id": 14,
+      "account_id": 1,
+      "txn_type": "PAYMENT",
+      "amount": "1",
+      "counterparty_account": "counterparty_1",
+      "description": "description_1",
+      "txn_time": "2025-02-14 12:30:00",
+      "status": "FAILED"
+    },
+    {
+      "txn_id": 15,
+      "account_id": 1,
+      "txn_type": "DEPOSIT",
+      "amount": "0",
+      "counterparty_account": "counterparty_2",
+      "description": "description_2",
+      "txn_time": "2025-03-15 12:30:00",
+      "status": "REVERSED"
+    },
+    {
+      "txn_id": 16,
+      "account_id": 999003,
+      "txn_type": "WITHDRAWAL",
+      "amount": "0",
+      "counterparty_account": null,
+      "description": null,
+      "txn_time": "2025-04-16 12:30:00",
+      "status": null
+    },
+    {
+      "txn_id": 17,
+      "account_id": 1,
+      "txn_type": "TRANSFER_IN",
+      "amount": "-1",
+      "counterparty_account": "counterparty_1",
+      "description": "description_1",
+      "txn_time": "2025-05-17 12:30:00",
+      "status": "COMPLETED"
+    },
+    {
+      "txn_id": 18,
+      "account_id": 1,
+      "txn_type": "TRANSFER_OUT",
+      "amount": "1",
+      "counterparty_account": "counterparty_2",
+      "description": "description_2",
+      "txn_time": "2025-06-18 12:30:00",
+      "status": "FAILED"
+    },
+    {
+      "txn_id": 19,
+      "account_id": 999003,
+      "txn_type": "PAYMENT",
+      "amount": "0",
+      "counterparty_account": null,
+      "description": null,
+      "txn_time": "2025-01-19 12:30:00",
+      "status": null
+    },
+    {
+      "txn_id": 20,
+      "account_id": 1,
+      "txn_type": "DEPOSIT",
+      "amount": "0",
+      "counterparty_account": "counterparty_1",
+      "description": "description_1",
+      "txn_time": "2025-02-20 12:30:00",
+      "status": "PENDING"
+    },
+    {
+      "txn_id": 21,
+      "account_id": 1,
+      "txn_type": "WITHDRAWAL",
+      "amount": "-1",
+      "counterparty_account": null,
+      "description": null,
+      "txn_time": "2025-03-01 12:30:00",
+      "status": "COMPLETED"
+    },
+    {
+      "txn_id": 22,
+      "account_id": 999003,
+      "txn_type": "TRANSFER_IN",
+      "amount": "1",
+      "counterparty_account": null,
+      "description": null,
+      "txn_time": "2025-04-02 12:30:00",
+      "status": null
+    },
+    {
+      "txn_id": 23,
+      "account_id": 1,
+      "txn_type": "TRANSFER_OUT",
+      "amount": "0",
+      "counterparty_account": "counterparty_1",
+      "description": "description_1",
+      "txn_time": "2025-05-03 12:30:00",
+      "status": "REVERSED"
+    },
+    {
+      "txn_id": 24,
+      "account_id": 1,
+      "txn_type": "PAYMENT",
+      "amount": "0",
+      "counterparty_account": "counterparty_2",
+      "description": "description_2",
+      "txn_time": "2025-06-04 12:30:00",
+      "status": "PENDING"
+    }
+  ],
+  "finance_cards": [
+    {
+      "card_id": 1,
+      "account_id": 999003,
+      "card_no": "SYNTHCARD0000000001",
+      "card_type": "CREDIT",
+      "expiry_date": "2025-01-01",
+      "cvv_hash": "acb773b11938e6cbfe82846e66df13227c1ce3eb9c261b09a10b3454230375db",
+      "status": null,
+      "issued_at": null
+    },
+    {
+      "card_id": 2,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000002",
+      "card_type": "PREPAID",
+      "expiry_date": "2025-02-02",
+      "cvv_hash": "d6513767da4e46ec648cdc50c047bc19916acbb92f577de889585031ce608790",
+      "status": "EXPIRED",
+      "issued_at": "2025-02-02 12:30:00"
+    },
+    {
+      "card_id": 3,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000003",
+      "card_type": "DEBIT",
+      "expiry_date": "2025-03-03",
+      "cvv_hash": "d1cf20f53749992c058bb9e0a2d8754baf85eefa5cb2649b19ac772f3adefe83",
+      "status": "ACTIVE",
+      "issued_at": "2025-03-03 12:30:00"
+    },
+    {
+      "card_id": 4,
+      "account_id": 999003,
+      "card_no": "SYNTHCARD0000000004",
+      "card_type": "CREDIT",
+      "expiry_date": "2025-04-04",
+      "cvv_hash": "a7abc5dac82846c72b7f1ae9f2600cf96858e4d021deb8e02c26ba52d3054003",
+      "status": null,
+      "issued_at": null
+    },
+    {
+      "card_id": 5,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000005",
+      "card_type": "PREPAID",
+      "expiry_date": "2025-05-05",
+      "cvv_hash": "d7d0d398ebc8386b089925cce49e7cf5c9422fedc0d1fed1b7d27cb041e21267",
+      "status": "EXPIRED",
+      "issued_at": "2025-05-05 12:30:00"
+    },
+    {
+      "card_id": 6,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000006",
+      "card_type": "DEBIT",
+      "expiry_date": "2025-06-06",
+      "cvv_hash": "b4f77f6d2c14859feb1e8caec672c8c5602369f8180c852990c911b1cb322321",
+      "status": "ACTIVE",
+      "issued_at": "2025-06-06 12:30:00"
+    },
+    {
+      "card_id": 7,
+      "account_id": 999003,
+      "card_no": "SYNTHCARD0000000007",
+      "card_type": "CREDIT",
+      "expiry_date": "2025-01-07",
+      "cvv_hash": "4bccbee7ef915cebac533af07bef9a2cba041157ccb6596dfc2410cfc20c88ba",
+      "status": null,
+      "issued_at": null
+    },
+    {
+      "card_id": 8,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000008",
+      "card_type": "PREPAID",
+      "expiry_date": "2025-02-08",
+      "cvv_hash": "93cfd7573185cf4906a2c9b3da17a007910a1d83c5045176e47863fc2f8c07db",
+      "status": "EXPIRED",
+      "issued_at": "2025-02-08 12:30:00"
+    },
+    {
+      "card_id": 9,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000009",
+      "card_type": "DEBIT",
+      "expiry_date": "2025-03-09",
+      "cvv_hash": "3e693984aac4993a5af90c330b686967bf732d3ed42d96cfea54ed9e3a096ff2",
+      "status": "ACTIVE",
+      "issued_at": "2025-03-09 12:30:00"
+    },
+    {
+      "card_id": 10,
+      "account_id": 999003,
+      "card_no": "SYNTHCARD0000000010",
+      "card_type": "CREDIT",
+      "expiry_date": "2025-04-10",
+      "cvv_hash": "e1e7581c2f78a9bab5cb4c6da598eb7bfc953890be4d5af5754f9527fe56fe70",
+      "status": null,
+      "issued_at": null
+    },
+    {
+      "card_id": 11,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000011",
+      "card_type": "PREPAID",
+      "expiry_date": "2025-05-11",
+      "cvv_hash": "eff240f2286249678b70a2a30a86c8ff32832fcccfd706c95e0ddf08d2e45960",
+      "status": "EXPIRED",
+      "issued_at": null
+    },
+    {
+      "card_id": 12,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000012",
+      "card_type": "DEBIT",
+      "expiry_date": "2025-06-12",
+      "cvv_hash": "d62a822e4c44126241ce78169e6467267776b78db8a90cdc37b17ba79ff0c905",
+      "status": "ACTIVE",
+      "issued_at": "2025-06-12 12:30:00"
+    },
+    {
+      "card_id": 13,
+      "account_id": 999003,
+      "card_no": "SYNTHCARD0000000013",
+      "card_type": "CREDIT",
+      "expiry_date": "2025-01-13",
+      "cvv_hash": "7397ba4eef4b5eb86b6c39beee7309f9d42f0c51cb1d9e82f5e9991b796812c3",
+      "status": null,
+      "issued_at": null
+    },
+    {
+      "card_id": 14,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000014",
+      "card_type": "PREPAID",
+      "expiry_date": "2025-02-14",
+      "cvv_hash": "562a91b454d3d02dd1afc82080c25fd8a639d17e0ec81fa0d3a2f73031b92c17",
+      "status": "EXPIRED",
+      "issued_at": "2025-02-14 12:30:00"
+    },
+    {
+      "card_id": 15,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000015",
+      "card_type": "DEBIT",
+      "expiry_date": "2025-03-15",
+      "cvv_hash": "b3e174bb734a821b06e8266954987f886c6e4c19ea43163d040ffe2ed48b225b",
+      "status": "ACTIVE",
+      "issued_at": "2025-03-15 12:30:00"
+    },
+    {
+      "card_id": 16,
+      "account_id": 999003,
+      "card_no": "SYNTHCARD0000000016",
+      "card_type": "CREDIT",
+      "expiry_date": "2025-04-16",
+      "cvv_hash": "66ed3599afadaba57df6ac0b6f1643b84f59bee4e7249c9f3b5c6892b13dacb5",
+      "status": null,
+      "issued_at": null
+    },
+    {
+      "card_id": 17,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000017",
+      "card_type": "PREPAID",
+      "expiry_date": "2025-05-17",
+      "cvv_hash": "3e1ef9ae8151a717a0de64e363a4c2bb73bf32565c817ef2379a409c49451192",
+      "status": "EXPIRED",
+      "issued_at": "2025-05-17 12:30:00"
+    },
+    {
+      "card_id": 18,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000018",
+      "card_type": "DEBIT",
+      "expiry_date": "2025-06-18",
+      "cvv_hash": "7cabb599f7a7e062ed9913e4ce3774e061534d4205750b3bbe2bd50f560ea515",
+      "status": "ACTIVE",
+      "issued_at": "2025-06-18 12:30:00"
+    },
+    {
+      "card_id": 19,
+      "account_id": 999003,
+      "card_no": "SYNTHCARD0000000019",
+      "card_type": "CREDIT",
+      "expiry_date": "2025-01-19",
+      "cvv_hash": "4f38bd3bc528f357d44b93b88b12075ae653f81b38c7248551ca72f68e57798a",
+      "status": null,
+      "issued_at": null
+    },
+    {
+      "card_id": 20,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000020",
+      "card_type": "PREPAID",
+      "expiry_date": "2025-02-20",
+      "cvv_hash": "f8f8da656103b9df67ca8c88975c0340ce401e70821dbad45803fa8946def870",
+      "status": "EXPIRED",
+      "issued_at": "2025-02-20 12:30:00"
+    },
+    {
+      "card_id": 21,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000021",
+      "card_type": "DEBIT",
+      "expiry_date": "2025-03-01",
+      "cvv_hash": "5f68b08f2d9740d045789b7aa7512ac717a9c37569a55e9ba48c401ff07fbdc3",
+      "status": "ACTIVE",
+      "issued_at": null
+    },
+    {
+      "card_id": 22,
+      "account_id": 999003,
+      "card_no": "SYNTHCARD0000000022",
+      "card_type": "CREDIT",
+      "expiry_date": "2025-04-02",
+      "cvv_hash": "18df2fd181826b17f0f9d541b22d6df11df123a848f31fb0dbae5d8b908729bc",
+      "status": null,
+      "issued_at": null
+    },
+    {
+      "card_id": 23,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000023",
+      "card_type": "PREPAID",
+      "expiry_date": "2025-05-03",
+      "cvv_hash": "951373ceae840abb1fa728cd33e3b8dcade7ac7b85970c6d5fd3ca53b1ca8d6e",
+      "status": "EXPIRED",
+      "issued_at": "2025-05-03 12:30:00"
+    },
+    {
+      "card_id": 24,
+      "account_id": 1,
+      "card_no": "SYNTHCARD0000000024",
+      "card_type": "DEBIT",
+      "expiry_date": "2025-06-04",
+      "cvv_hash": "579279642157c176c7290452457e5f5fb67cceecb129c4082ee3925dcdc50920",
+      "status": "ACTIVE",
+      "issued_at": "2025-06-04 12:30:00"
+    }
+  ],
+  "ecom_users": [
+    {
+      "user_id": 1,
+      "username": "username_1",
+      "email": "synthetic1@example.invalid",
+      "phone": null,
+      "real_name": null,
+      "user_type": null,
+      "status": null,
+      "registered_at": null,
+      "last_login": null
+    },
+    {
+      "user_id": 2,
+      "username": "username_2",
+      "email": "synthetic2@example.invalid",
+      "phone": "TEST-000002",
+      "real_name": "real_name_1",
+      "user_type": "ADMIN",
+      "status": "DELETED",
+      "registered_at": "2025-02-02 12:30:00",
+      "last_login": "2025-02-02 12:30:00"
+    },
+    {
+      "user_id": 3,
+      "username": "username_3",
+      "email": "synthetic3@example.invalid",
+      "phone": "TEST-000003",
+      "real_name": "real_name_2",
+      "user_type": "BUYER",
+      "status": "ACTIVE",
+      "registered_at": "2025-03-03 12:30:00",
+      "last_login": "2025-03-03 12:30:00"
+    },
+    {
+      "user_id": 4,
+      "username": "username_4",
+      "email": "synthetic4@example.invalid",
+      "phone": null,
+      "real_name": null,
+      "user_type": null,
+      "status": null,
+      "registered_at": null,
+      "last_login": null
+    },
+    {
+      "user_id": 5,
+      "username": "username_5",
+      "email": "synthetic5@example.invalid",
+      "phone": "TEST-000005",
+      "real_name": "real_name_1",
+      "user_type": "ADMIN",
+      "status": "DELETED",
+      "registered_at": "2025-05-05 12:30:00",
+      "last_login": "2025-05-05 12:30:00"
+    },
+    {
+      "user_id": 6,
+      "username": "username_6",
+      "email": "synthetic6@example.invalid",
+      "phone": "TEST-000006",
+      "real_name": "real_name_2",
+      "user_type": "BUYER",
+      "status": "ACTIVE",
+      "registered_at": "2025-06-06 12:30:00",
+      "last_login": "2025-06-06 12:30:00"
+    },
+    {
+      "user_id": 7,
+      "username": "username_7",
+      "email": "synthetic7@example.invalid",
+      "phone": null,
+      "real_name": null,
+      "user_type": null,
+      "status": null,
+      "registered_at": null,
+      "last_login": null
+    },
+    {
+      "user_id": 8,
+      "username": "username_8",
+      "email": "synthetic8@example.invalid",
+      "phone": "TEST-000008",
+      "real_name": "real_name_1",
+      "user_type": "ADMIN",
+      "status": "DELETED",
+      "registered_at": "2025-02-08 12:30:00",
+      "last_login": "2025-02-08 12:30:00"
+    },
+    {
+      "user_id": 9,
+      "username": "username_9",
+      "email": "synthetic9@example.invalid",
+      "phone": "TEST-000009",
+      "real_name": "real_name_2",
+      "user_type": "BUYER",
+      "status": "ACTIVE",
+      "registered_at": "2025-03-09 12:30:00",
+      "last_login": "2025-03-09 12:30:00"
+    },
+    {
+      "user_id": 10,
+      "username": "username_10",
+      "email": "synthetic10@example.invalid",
+      "phone": null,
+      "real_name": null,
+      "user_type": null,
+      "status": null,
+      "registered_at": null,
+      "last_login": null
+    },
+    {
+      "user_id": 11,
+      "username": "username_11",
+      "email": "synthetic11@example.invalid",
+      "phone": null,
+      "real_name": null,
+      "user_type": "ADMIN",
+      "status": "DELETED",
+      "registered_at": null,
+      "last_login": null
+    },
+    {
+      "user_id": 12,
+      "username": "username_12",
+      "email": "synthetic12@example.invalid",
+      "phone": "TEST-000012",
+      "real_name": "real_name_2",
+      "user_type": "BUYER",
+      "status": "ACTIVE",
+      "registered_at": "2025-06-12 12:30:00",
+      "last_login": "2025-06-12 12:30:00"
+    },
+    {
+      "user_id": 13,
+      "username": "username_13",
+      "email": "synthetic13@example.invalid",
+      "phone": null,
+      "real_name": null,
+      "user_type": null,
+      "status": null,
+      "registered_at": null,
+      "last_login": null
+    },
+    {
+      "user_id": 14,
+      "username": "username_14",
+      "email": "synthetic14@example.invalid",
+      "phone": "TEST-000014",
+      "real_name": "real_name_1",
+      "user_type": "ADMIN",
+      "status": "DELETED",
+      "registered_at": "2025-02-14 12:30:00",
+      "last_login": "2025-02-14 12:30:00"
+    },
+    {
+      "user_id": 15,
+      "username": "username_15",
+      "email": "synthetic15@example.invalid",
+      "phone": "TEST-000015",
+      "real_name": "real_name_2",
+      "user_type": "BUYER",
+      "status": "ACTIVE",
+      "registered_at": "2025-03-15 12:30:00",
+      "last_login": "2025-03-15 12:30:00"
+    },
+    {
+      "user_id": 16,
+      "username": "username_16",
+      "email": "synthetic16@example.invalid",
+      "phone": null,
+      "real_name": null,
+      "user_type": null,
+      "status": null,
+      "registered_at": null,
+      "last_login": null
+    },
+    {
+      "user_id": 17,
+      "username": "username_17",
+      "email": "synthetic17@example.invalid",
+      "phone": "TEST-000017",
+      "real_name": "real_name_1",
+      "user_type": "ADMIN",
+      "status": "DELETED",
+      "registered_at": "2025-05-17 12:30:00",
+      "last_login": "2025-05-17 12:30:00"
+    },
+    {
+      "user_id": 18,
+      "username": "username_18",
+      "email": "synthetic18@example.invalid",
+      "phone": "TEST-000018",
+      "real_name": "real_name_2",
+      "user_type": "BUYER",
+      "status": "ACTIVE",
+      "registered_at": "2025-06-18 12:30:00",
+      "last_login": "2025-06-18 12:30:00"
+    },
+    {
+      "user_id": 19,
+      "username": "username_19",
+      "email": "synthetic19@example.invalid",
+      "phone": null,
+      "real_name": null,
+      "user_type": null,
+      "status": null,
+      "registered_at": null,
+      "last_login": null
+    },
+    {
+      "user_id": 20,
+      "username": "username_20",
+      "email": "synthetic20@example.invalid",
+      "phone": "TEST-000020",
+      "real_name": "real_name_1",
+      "user_type": "ADMIN",
+      "status": "DELETED",
+      "registered_at": "2025-02-20 12:30:00",
+      "last_login": "2025-02-20 12:30:00"
+    },
+    {
+      "user_id": 21,
+      "username": "username_21",
+      "email": "synthetic21@example.invalid",
+      "phone": null,
+      "real_name": null,
+      "user_type": "BUYER",
+      "status": "ACTIVE",
+      "registered_at": null,
+      "last_login": null
+    },
+    {
+      "user_id": 22,
+      "username": "username_22",
+      "email": "synthetic22@example.invalid",
+      "phone": null,
+      "real_name": null,
+      "user_type": null,
+      "status": null,
+      "registered_at": null,
+      "last_login": null
+    },
+    {
+      "user_id": 23,
+      "username": "username_23",
+      "email": "synthetic23@example.invalid",
+      "phone": "TEST-000023",
+      "real_name": "real_name_1",
+      "user_type": "ADMIN",
+      "status": "DELETED",
+      "registered_at": "2025-05-03 12:30:00",
+      "last_login": "2025-05-03 12:30:00"
+    },
+    {
+      "user_id": 24,
+      "username": "username_24",
+      "email": "synthetic24@example.invalid",
+      "phone": "TEST-000024",
+      "real_name": "real_name_2",
+      "user_type": "BUYER",
+      "status": "ACTIVE",
+      "registered_at": "2025-06-04 12:30:00",
+      "last_login": "2025-06-04 12:30:00"
+    }
+  ],
+  "ecom_products": [
+    {
+      "product_id": 1,
+      "seller_id": 999003,
+      "title": "title_0",
+      "description": null,
+      "category": null,
+      "price": "-1",
+      "stock_qty": 5,
+      "status": null,
+      "created_at": null
+    },
+    {
+      "product_id": 2,
+      "seller_id": 1,
+      "title": "title_1",
+      "description": "description_1",
+      "category": "category_1",
+      "price": "1",
+      "stock_qty": 0,
+      "status": "REMOVED",
+      "created_at": "2025-02-02 12:30:00"
+    },
+    {
+      "product_id": 3,
+      "seller_id": 1,
+      "title": "title_2",
+      "description": "description_2",
+      "category": "category_2",
+      "price": "0",
+      "stock_qty": -1,
+      "status": "LISTED",
+      "created_at": "2025-03-03 12:30:00"
+    },
+    {
+      "product_id": 4,
+      "seller_id": 999003,
+      "title": "title_0",
+      "description": null,
+      "category": null,
+      "price": "0",
+      "stock_qty": 2,
+      "status": null,
+      "created_at": null
+    },
+    {
+      "product_id": 5,
+      "seller_id": 1,
+      "title": "title_1",
+      "description": "description_1",
+      "category": "category_1",
+      "price": "-1",
+      "stock_qty": 2,
+      "status": "REMOVED",
+      "created_at": "2025-05-05 12:30:00"
+    },
+    {
+      "product_id": 6,
+      "seller_id": 1,
+      "title": "title_2",
+      "description": "description_2",
+      "category": "category_2",
+      "price": "1",
+      "stock_qty": 5,
+      "status": "LISTED",
+      "created_at": "2025-06-06 12:30:00"
+    },
+    {
+      "product_id": 7,
+      "seller_id": 999003,
+      "title": "title_0",
+      "description": null,
+      "category": null,
+      "price": "0",
+      "stock_qty": 0,
+      "status": null,
+      "created_at": null
+    },
+    {
+      "product_id": 8,
+      "seller_id": 1,
+      "title": "title_1",
+      "description": "description_1",
+      "category": "category_1",
+      "price": "0",
+      "stock_qty": -1,
+      "status": "REMOVED",
+      "created_at": "2025-02-08 12:30:00"
+    },
+    {
+      "product_id": 9,
+      "seller_id": 1,
+      "title": "title_2",
+      "description": "description_2",
+      "category": "category_2",
+      "price": "-1",
+      "stock_qty": 2,
+      "status": "LISTED",
+      "created_at": "2025-03-09 12:30:00"
+    },
+    {
+      "product_id": 10,
+      "seller_id": 999003,
+      "title": "title_0",
+      "description": null,
+      "category": null,
+      "price": "1",
+      "stock_qty": 2,
+      "status": null,
+      "created_at": null
+    },
+    {
+      "product_id": 11,
+      "seller_id": 1,
+      "title": "title_1",
+      "description": null,
+      "category": null,
+      "price": "0",
+      "stock_qty": 5,
+      "status": "REMOVED",
+      "created_at": null
+    },
+    {
+      "product_id": 12,
+      "seller_id": 1,
+      "title": "title_2",
+      "description": "description_2",
+      "category": "category_2",
+      "price": "0",
+      "stock_qty": 0,
+      "status": "LISTED",
+      "created_at": "2025-06-12 12:30:00"
+    },
+    {
+      "product_id": 13,
+      "seller_id": 999003,
+      "title": "title_0",
+      "description": null,
+      "category": null,
+      "price": "-1",
+      "stock_qty": -1,
+      "status": null,
+      "created_at": null
+    },
+    {
+      "product_id": 14,
+      "seller_id": 1,
+      "title": "title_1",
+      "description": "description_1",
+      "category": "category_1",
+      "price": "1",
+      "stock_qty": 2,
+      "status": "REMOVED",
+      "created_at": "2025-02-14 12:30:00"
+    },
+    {
+      "product_id": 15,
+      "seller_id": 1,
+      "title": "title_2",
+      "description": "description_2",
+      "category": "category_2",
+      "price": "0",
+      "stock_qty": 2,
+      "status": "LISTED",
+      "created_at": "2025-03-15 12:30:00"
+    },
+    {
+      "product_id": 16,
+      "seller_id": 999003,
+      "title": "title_0",
+      "description": null,
+      "category": null,
+      "price": "0",
+      "stock_qty": 5,
+      "status": null,
+      "created_at": null
+    },
+    {
+      "product_id": 17,
+      "seller_id": 1,
+      "title": "title_1",
+      "description": "description_1",
+      "category": "category_1",
+      "price": "-1",
+      "stock_qty": 0,
+      "status": "REMOVED",
+      "created_at": "2025-05-17 12:30:00"
+    },
+    {
+      "product_id": 18,
+      "seller_id": 1,
+      "title": "title_2",
+      "description": "description_2",
+      "category": "category_2",
+      "price": "1",
+      "stock_qty": -1,
+      "status": "LISTED",
+      "created_at": "2025-06-18 12:30:00"
+    },
+    {
+      "product_id": 19,
+      "seller_id": 999003,
+      "title": "title_0",
+      "description": null,
+      "category": null,
+      "price": "0",
+      "stock_qty": 2,
+      "status": null,
+      "created_at": null
+    },
+    {
+      "product_id": 20,
+      "seller_id": 1,
+      "title": "title_1",
+      "description": "description_1",
+      "category": "category_1",
+      "price": "0",
+      "stock_qty": 2,
+      "status": "REMOVED",
+      "created_at": "2025-02-20 12:30:00"
+    },
+    {
+      "product_id": 21,
+      "seller_id": 1,
+      "title": "title_2",
+      "description": null,
+      "category": null,
+      "price": "-1",
+      "stock_qty": 5,
+      "status": "LISTED",
+      "created_at": null
+    },
+    {
+      "product_id": 22,
+      "seller_id": 999003,
+      "title": "title_0",
+      "description": null,
+      "category": null,
+      "price": "1",
+      "stock_qty": 0,
+      "status": null,
+      "created_at": null
+    },
+    {
+      "product_id": 23,
+      "seller_id": 1,
+      "title": "title_1",
+      "description": "description_1",
+      "category": "category_1",
+      "price": "0",
+      "stock_qty": -1,
+      "status": "REMOVED",
+      "created_at": "2025-05-03 12:30:00"
+    },
+    {
+      "product_id": 24,
+      "seller_id": 1,
+      "title": "title_2",
+      "description": "description_2",
+      "category": "category_2",
+      "price": "0",
+      "stock_qty": 2,
+      "status": "LISTED",
+      "created_at": "2025-06-04 12:30:00"
+    }
+  ],
+  "ecom_orders": [
+    {
+      "order_id": 1,
+      "buyer_id": 999003,
+      "total_amount": "-1",
+      "status": null,
+      "shipping_address": null,
+      "created_at": null,
+      "paid_at": null,
+      "shipped_at": null,
+      "delivered_at": null
+    },
+    {
+      "order_id": 2,
+      "buyer_id": 1,
+      "total_amount": "1",
+      "status": "SHIPPED",
+      "shipping_address": "shipping_add_1",
+      "created_at": "2025-02-02 12:30:00",
+      "paid_at": "2025-02-02 12:30:00",
+      "shipped_at": "2025-02-02 12:30:00",
+      "delivered_at": "2025-02-02 12:30:00"
+    },
+    {
+      "order_id": 3,
+      "buyer_id": 1,
+      "total_amount": "0",
+      "status": "DELIVERED",
+      "shipping_address": "shipping_add_2",
+      "created_at": "2025-03-03 12:30:00",
+      "paid_at": "2025-03-03 12:30:00",
+      "shipped_at": "2025-03-03 12:30:00",
+      "delivered_at": "2025-03-03 12:30:00"
+    },
+    {
+      "order_id": 4,
+      "buyer_id": 999003,
+      "total_amount": "0",
+      "status": null,
+      "shipping_address": null,
+      "created_at": null,
+      "paid_at": null,
+      "shipped_at": null,
+      "delivered_at": null
+    },
+    {
+      "order_id": 5,
+      "buyer_id": 1,
+      "total_amount": "-1",
+      "status": "REFUNDED",
+      "shipping_address": "shipping_add_1",
+      "created_at": "2025-05-05 12:30:00",
+      "paid_at": "2025-05-05 12:30:00",
+      "shipped_at": "2025-05-05 12:30:00",
+      "delivered_at": "2025-05-05 12:30:00"
+    },
+    {
+      "order_id": 6,
+      "buyer_id": 1,
+      "total_amount": "1",
+      "status": "CREATED",
+      "shipping_address": "shipping_add_2",
+      "created_at": "2025-06-06 12:30:00",
+      "paid_at": "2025-06-06 12:30:00",
+      "shipped_at": "2025-06-06 12:30:00",
+      "delivered_at": "2025-06-06 12:30:00"
+    },
+    {
+      "order_id": 7,
+      "buyer_id": 999003,
+      "total_amount": "0",
+      "status": null,
+      "shipping_address": null,
+      "created_at": null,
+      "paid_at": null,
+      "shipped_at": null,
+      "delivered_at": null
+    },
+    {
+      "order_id": 8,
+      "buyer_id": 1,
+      "total_amount": "0",
+      "status": "SHIPPED",
+      "shipping_address": "shipping_add_1",
+      "created_at": "2025-02-08 12:30:00",
+      "paid_at": "2025-02-08 12:30:00",
+      "shipped_at": "2025-02-08 12:30:00",
+      "delivered_at": "2025-02-08 12:30:00"
+    },
+    {
+      "order_id": 9,
+      "buyer_id": 1,
+      "total_amount": "-1",
+      "status": "DELIVERED",
+      "shipping_address": "shipping_add_2",
+      "created_at": "2025-03-09 12:30:00",
+      "paid_at": "2025-03-09 12:30:00",
+      "shipped_at": "2025-03-09 12:30:00",
+      "delivered_at": "2025-03-09 12:30:00"
+    },
+    {
+      "order_id": 10,
+      "buyer_id": 999003,
+      "total_amount": "1",
+      "status": null,
+      "shipping_address": null,
+      "created_at": null,
+      "paid_at": null,
+      "shipped_at": null,
+      "delivered_at": null
+    },
+    {
+      "order_id": 11,
+      "buyer_id": 1,
+      "total_amount": "0",
+      "status": "REFUNDED",
+      "shipping_address": null,
+      "created_at": null,
+      "paid_at": null,
+      "shipped_at": null,
+      "delivered_at": null
+    },
+    {
+      "order_id": 12,
+      "buyer_id": 1,
+      "total_amount": "0",
+      "status": "CREATED",
+      "shipping_address": "shipping_add_2",
+      "created_at": "2025-06-12 12:30:00",
+      "paid_at": "2025-06-12 12:30:00",
+      "shipped_at": "2025-06-12 12:30:00",
+      "delivered_at": "2025-06-12 12:30:00"
+    },
+    {
+      "order_id": 13,
+      "buyer_id": 999003,
+      "total_amount": "-1",
+      "status": null,
+      "shipping_address": null,
+      "created_at": null,
+      "paid_at": null,
+      "shipped_at": null,
+      "delivered_at": null
+    },
+    {
+      "order_id": 14,
+      "buyer_id": 1,
+      "total_amount": "1",
+      "status": "SHIPPED",
+      "shipping_address": "shipping_add_1",
+      "created_at": "2025-02-14 12:30:00",
+      "paid_at": "2025-02-14 12:30:00",
+      "shipped_at": "2025-02-14 12:30:00",
+      "delivered_at": "2025-02-14 12:30:00"
+    },
+    {
+      "order_id": 15,
+      "buyer_id": 1,
+      "total_amount": "0",
+      "status": "DELIVERED",
+      "shipping_address": "shipping_add_2",
+      "created_at": "2025-03-15 12:30:00",
+      "paid_at": "2025-03-15 12:30:00",
+      "shipped_at": "2025-03-15 12:30:00",
+      "delivered_at": "2025-03-15 12:30:00"
+    },
+    {
+      "order_id": 16,
+      "buyer_id": 999003,
+      "total_amount": "0",
+      "status": null,
+      "shipping_address": null,
+      "created_at": null,
+      "paid_at": null,
+      "shipped_at": null,
+      "delivered_at": null
+    },
+    {
+      "order_id": 17,
+      "buyer_id": 1,
+      "total_amount": "-1",
+      "status": "REFUNDED",
+      "shipping_address": "shipping_add_1",
+      "created_at": "2025-05-17 12:30:00",
+      "paid_at": "2025-05-17 12:30:00",
+      "shipped_at": "2025-05-17 12:30:00",
+      "delivered_at": "2025-05-17 12:30:00"
+    },
+    {
+      "order_id": 18,
+      "buyer_id": 1,
+      "total_amount": "1",
+      "status": "CREATED",
+      "shipping_address": "shipping_add_2",
+      "created_at": "2025-06-18 12:30:00",
+      "paid_at": "2025-06-18 12:30:00",
+      "shipped_at": "2025-06-18 12:30:00",
+      "delivered_at": "2025-06-18 12:30:00"
+    },
+    {
+      "order_id": 19,
+      "buyer_id": 999003,
+      "total_amount": "0",
+      "status": null,
+      "shipping_address": null,
+      "created_at": null,
+      "paid_at": null,
+      "shipped_at": null,
+      "delivered_at": null
+    },
+    {
+      "order_id": 20,
+      "buyer_id": 1,
+      "total_amount": "0",
+      "status": "SHIPPED",
+      "shipping_address": "shipping_add_1",
+      "created_at": "2025-02-20 12:30:00",
+      "paid_at": "2025-02-20 12:30:00",
+      "shipped_at": "2025-02-20 12:30:00",
+      "delivered_at": "2025-02-20 12:30:00"
+    },
+    {
+      "order_id": 21,
+      "buyer_id": 1,
+      "total_amount": "-1",
+      "status": "DELIVERED",
+      "shipping_address": null,
+      "created_at": null,
+      "paid_at": null,
+      "shipped_at": null,
+      "delivered_at": null
+    },
+    {
+      "order_id": 22,
+      "buyer_id": 999003,
+      "total_amount": "1",
+      "status": null,
+      "shipping_address": null,
+      "created_at": null,
+      "paid_at": null,
+      "shipped_at": null,
+      "delivered_at": null
+    },
+    {
+      "order_id": 23,
+      "buyer_id": 1,
+      "total_amount": "0",
+      "status": "REFUNDED",
+      "shipping_address": "shipping_add_1",
+      "created_at": "2025-05-03 12:30:00",
+      "paid_at": "2025-05-03 12:30:00",
+      "shipped_at": "2025-05-03 12:30:00",
+      "delivered_at": "2025-05-03 12:30:00"
+    },
+    {
+      "order_id": 24,
+      "buyer_id": 1,
+      "total_amount": "0",
+      "status": "CREATED",
+      "shipping_address": "shipping_add_2",
+      "created_at": "2025-06-04 12:30:00",
+      "paid_at": "2025-06-04 12:30:00",
+      "shipped_at": "2025-06-04 12:30:00",
+      "delivered_at": "2025-06-04 12:30:00"
+    }
+  ],
+  "ecom_order_items": [
+    {
+      "item_id": 1,
+      "order_id": 999003,
+      "product_id": 999003,
+      "quantity": 5,
+      "unit_price": "-1",
+      "subtotal": "-5"
+    },
+    {
+      "item_id": 2,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 0,
+      "unit_price": "1",
+      "subtotal": "0"
+    },
+    {
+      "item_id": 3,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": -1,
+      "unit_price": "0",
+      "subtotal": "-0"
+    },
+    {
+      "item_id": 4,
+      "order_id": 999003,
+      "product_id": 999003,
+      "quantity": 2,
+      "unit_price": "0",
+      "subtotal": "0"
+    },
+    {
+      "item_id": 5,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 2,
+      "unit_price": "-1",
+      "subtotal": "-2"
+    },
+    {
+      "item_id": 6,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 5,
+      "unit_price": "1",
+      "subtotal": "5"
+    },
+    {
+      "item_id": 7,
+      "order_id": 999003,
+      "product_id": 999003,
+      "quantity": 0,
+      "unit_price": "0",
+      "subtotal": "0"
+    },
+    {
+      "item_id": 8,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": -1,
+      "unit_price": "0",
+      "subtotal": "-0"
+    },
+    {
+      "item_id": 9,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 2,
+      "unit_price": "-1",
+      "subtotal": "-2"
+    },
+    {
+      "item_id": 10,
+      "order_id": 999003,
+      "product_id": 999003,
+      "quantity": 2,
+      "unit_price": "1",
+      "subtotal": "2"
+    },
+    {
+      "item_id": 11,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 5,
+      "unit_price": "0",
+      "subtotal": "0"
+    },
+    {
+      "item_id": 12,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 0,
+      "unit_price": "0",
+      "subtotal": "0"
+    },
+    {
+      "item_id": 13,
+      "order_id": 999003,
+      "product_id": 999003,
+      "quantity": -1,
+      "unit_price": "-1",
+      "subtotal": "1"
+    },
+    {
+      "item_id": 14,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 2,
+      "unit_price": "1",
+      "subtotal": "2"
+    },
+    {
+      "item_id": 15,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 2,
+      "unit_price": "0",
+      "subtotal": "0"
+    },
+    {
+      "item_id": 16,
+      "order_id": 999003,
+      "product_id": 999003,
+      "quantity": 5,
+      "unit_price": "0",
+      "subtotal": "0"
+    },
+    {
+      "item_id": 17,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 0,
+      "unit_price": "-1",
+      "subtotal": "-0"
+    },
+    {
+      "item_id": 18,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": -1,
+      "unit_price": "1",
+      "subtotal": "-1"
+    },
+    {
+      "item_id": 19,
+      "order_id": 999003,
+      "product_id": 999003,
+      "quantity": 2,
+      "unit_price": "0",
+      "subtotal": "0"
+    },
+    {
+      "item_id": 20,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 2,
+      "unit_price": "0",
+      "subtotal": "0"
+    },
+    {
+      "item_id": 21,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 5,
+      "unit_price": "-1",
+      "subtotal": "-5"
+    },
+    {
+      "item_id": 22,
+      "order_id": 999003,
+      "product_id": 999003,
+      "quantity": 0,
+      "unit_price": "1",
+      "subtotal": "0"
+    },
+    {
+      "item_id": 23,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": -1,
+      "unit_price": "0",
+      "subtotal": "-0"
+    },
+    {
+      "item_id": 24,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 2,
+      "unit_price": "0",
+      "subtotal": "0"
+    }
+  ],
+  "ecom_payments": [
+    {
+      "payment_id": 1,
+      "order_id": 999003,
+      "payment_method": "WECHAT",
+      "amount": "-1",
+      "status": null,
+      "transaction_no": null,
+      "paid_at": null
+    },
+    {
+      "payment_id": 2,
+      "order_id": 1,
+      "payment_method": "CARD",
+      "amount": "1",
+      "status": "FAILED",
+      "transaction_no": "transaction__1",
+      "paid_at": "2025-02-02 12:30:00"
+    },
+    {
+      "payment_id": 3,
+      "order_id": 1,
+      "payment_method": "BANK_TRANSFER",
+      "amount": "0",
+      "status": "REFUNDED",
+      "transaction_no": "transaction__2",
+      "paid_at": "2025-03-03 12:30:00"
+    },
+    {
+      "payment_id": 4,
+      "order_id": 999003,
+      "payment_method": "ALIPAY",
+      "amount": "0",
+      "status": null,
+      "transaction_no": null,
+      "paid_at": null
+    },
+    {
+      "payment_id": 5,
+      "order_id": 1,
+      "payment_method": "WECHAT",
+      "amount": "-1",
+      "status": "SUCCESS",
+      "transaction_no": "transaction__1",
+      "paid_at": "2025-05-05 12:30:00"
+    },
+    {
+      "payment_id": 6,
+      "order_id": 1,
+      "payment_method": "CARD",
+      "amount": "1",
+      "status": "FAILED",
+      "transaction_no": "transaction__2",
+      "paid_at": "2025-06-06 12:30:00"
+    },
+    {
+      "payment_id": 7,
+      "order_id": 999003,
+      "payment_method": "BANK_TRANSFER",
+      "amount": "0",
+      "status": null,
+      "transaction_no": null,
+      "paid_at": null
+    },
+    {
+      "payment_id": 8,
+      "order_id": 1,
+      "payment_method": "ALIPAY",
+      "amount": "0",
+      "status": "PENDING",
+      "transaction_no": "transaction__1",
+      "paid_at": "2025-02-08 12:30:00"
+    },
+    {
+      "payment_id": 9,
+      "order_id": 1,
+      "payment_method": "WECHAT",
+      "amount": "-1",
+      "status": "SUCCESS",
+      "transaction_no": "transaction__2",
+      "paid_at": "2025-03-09 12:30:00"
+    },
+    {
+      "payment_id": 10,
+      "order_id": 999003,
+      "payment_method": "CARD",
+      "amount": "1",
+      "status": null,
+      "transaction_no": null,
+      "paid_at": null
+    },
+    {
+      "payment_id": 11,
+      "order_id": 1,
+      "payment_method": "BANK_TRANSFER",
+      "amount": "0",
+      "status": "REFUNDED",
+      "transaction_no": null,
+      "paid_at": null
+    },
+    {
+      "payment_id": 12,
+      "order_id": 1,
+      "payment_method": "ALIPAY",
+      "amount": "0",
+      "status": "PENDING",
+      "transaction_no": "transaction__2",
+      "paid_at": "2025-06-12 12:30:00"
+    },
+    {
+      "payment_id": 13,
+      "order_id": 999003,
+      "payment_method": "WECHAT",
+      "amount": "-1",
+      "status": null,
+      "transaction_no": null,
+      "paid_at": null
+    },
+    {
+      "payment_id": 14,
+      "order_id": 1,
+      "payment_method": "CARD",
+      "amount": "1",
+      "status": "FAILED",
+      "transaction_no": "transaction__1",
+      "paid_at": "2025-02-14 12:30:00"
+    },
+    {
+      "payment_id": 15,
+      "order_id": 1,
+      "payment_method": "BANK_TRANSFER",
+      "amount": "0",
+      "status": "REFUNDED",
+      "transaction_no": "transaction__2",
+      "paid_at": "2025-03-15 12:30:00"
+    },
+    {
+      "payment_id": 16,
+      "order_id": 999003,
+      "payment_method": "ALIPAY",
+      "amount": "0",
+      "status": null,
+      "transaction_no": null,
+      "paid_at": null
+    },
+    {
+      "payment_id": 17,
+      "order_id": 1,
+      "payment_method": "WECHAT",
+      "amount": "-1",
+      "status": "SUCCESS",
+      "transaction_no": "transaction__1",
+      "paid_at": "2025-05-17 12:30:00"
+    },
+    {
+      "payment_id": 18,
+      "order_id": 1,
+      "payment_method": "CARD",
+      "amount": "1",
+      "status": "FAILED",
+      "transaction_no": "transaction__2",
+      "paid_at": "2025-06-18 12:30:00"
+    },
+    {
+      "payment_id": 19,
+      "order_id": 999003,
+      "payment_method": "BANK_TRANSFER",
+      "amount": "0",
+      "status": null,
+      "transaction_no": null,
+      "paid_at": null
+    },
+    {
+      "payment_id": 20,
+      "order_id": 1,
+      "payment_method": "ALIPAY",
+      "amount": "0",
+      "status": "PENDING",
+      "transaction_no": "transaction__1",
+      "paid_at": "2025-02-20 12:30:00"
+    },
+    {
+      "payment_id": 21,
+      "order_id": 1,
+      "payment_method": "WECHAT",
+      "amount": "-1",
+      "status": "SUCCESS",
+      "transaction_no": null,
+      "paid_at": null
+    },
+    {
+      "payment_id": 22,
+      "order_id": 999003,
+      "payment_method": "CARD",
+      "amount": "1",
+      "status": null,
+      "transaction_no": null,
+      "paid_at": null
+    },
+    {
+      "payment_id": 23,
+      "order_id": 1,
+      "payment_method": "BANK_TRANSFER",
+      "amount": "0",
+      "status": "REFUNDED",
+      "transaction_no": "transaction__1",
+      "paid_at": "2025-05-03 12:30:00"
+    },
+    {
+      "payment_id": 24,
+      "order_id": 1,
+      "payment_method": "ALIPAY",
+      "amount": "0",
+      "status": "PENDING",
+      "transaction_no": "transaction__2",
+      "paid_at": "2025-06-04 12:30:00"
+    }
+  ],
+  "ent_departments": [
+    {
+      "dept_id": 1,
+      "dept_name": "dept_name_0",
+      "parent_dept_id": null,
+      "manager_id": null,
+      "budget": null,
+      "location": null
+    },
+    {
+      "dept_id": 2,
+      "dept_name": "dept_name_1",
+      "parent_dept_id": 0,
+      "manager_id": 1,
+      "budget": "1",
+      "location": "location_1"
+    },
+    {
+      "dept_id": 3,
+      "dept_name": "dept_name_2",
+      "parent_dept_id": -1,
+      "manager_id": 1,
+      "budget": "0",
+      "location": "location_2"
+    },
+    {
+      "dept_id": 4,
+      "dept_name": "dept_name_0",
+      "parent_dept_id": null,
+      "manager_id": null,
+      "budget": null,
+      "location": null
+    },
+    {
+      "dept_id": 5,
+      "dept_name": "dept_name_1",
+      "parent_dept_id": 2,
+      "manager_id": 1,
+      "budget": "-1",
+      "location": "location_1"
+    },
+    {
+      "dept_id": 6,
+      "dept_name": "dept_name_2",
+      "parent_dept_id": 5,
+      "manager_id": 1,
+      "budget": "1",
+      "location": "location_2"
+    },
+    {
+      "dept_id": 7,
+      "dept_name": "dept_name_0",
+      "parent_dept_id": null,
+      "manager_id": null,
+      "budget": null,
+      "location": null
+    },
+    {
+      "dept_id": 8,
+      "dept_name": "dept_name_1",
+      "parent_dept_id": -1,
+      "manager_id": 1,
+      "budget": "0",
+      "location": "location_1"
+    },
+    {
+      "dept_id": 9,
+      "dept_name": "dept_name_2",
+      "parent_dept_id": 2,
+      "manager_id": 1,
+      "budget": "-1",
+      "location": "location_2"
+    },
+    {
+      "dept_id": 10,
+      "dept_name": "dept_name_0",
+      "parent_dept_id": null,
+      "manager_id": null,
+      "budget": null,
+      "location": null
+    },
+    {
+      "dept_id": 11,
+      "dept_name": "dept_name_1",
+      "parent_dept_id": 5,
+      "manager_id": 1,
+      "budget": "0",
+      "location": null
+    },
+    {
+      "dept_id": 12,
+      "dept_name": "dept_name_2",
+      "parent_dept_id": 0,
+      "manager_id": 1,
+      "budget": "0",
+      "location": "location_2"
+    },
+    {
+      "dept_id": 13,
+      "dept_name": "dept_name_0",
+      "parent_dept_id": null,
+      "manager_id": null,
+      "budget": null,
+      "location": null
+    },
+    {
+      "dept_id": 14,
+      "dept_name": "dept_name_1",
+      "parent_dept_id": 2,
+      "manager_id": 1,
+      "budget": "1",
+      "location": "location_1"
+    },
+    {
+      "dept_id": 15,
+      "dept_name": "dept_name_2",
+      "parent_dept_id": 2,
+      "manager_id": 1,
+      "budget": "0",
+      "location": "location_2"
+    },
+    {
+      "dept_id": 16,
+      "dept_name": "dept_name_0",
+      "parent_dept_id": null,
+      "manager_id": null,
+      "budget": null,
+      "location": null
+    },
+    {
+      "dept_id": 17,
+      "dept_name": "dept_name_1",
+      "parent_dept_id": 0,
+      "manager_id": 1,
+      "budget": "-1",
+      "location": "location_1"
+    },
+    {
+      "dept_id": 18,
+      "dept_name": "dept_name_2",
+      "parent_dept_id": -1,
+      "manager_id": 1,
+      "budget": "1",
+      "location": "location_2"
+    },
+    {
+      "dept_id": 19,
+      "dept_name": "dept_name_0",
+      "parent_dept_id": null,
+      "manager_id": null,
+      "budget": null,
+      "location": null
+    },
+    {
+      "dept_id": 20,
+      "dept_name": "dept_name_1",
+      "parent_dept_id": 2,
+      "manager_id": 1,
+      "budget": "0",
+      "location": "location_1"
+    },
+    {
+      "dept_id": 21,
+      "dept_name": "dept_name_2",
+      "parent_dept_id": 5,
+      "manager_id": 1,
+      "budget": "-1",
+      "location": null
+    },
+    {
+      "dept_id": 22,
+      "dept_name": "dept_name_0",
+      "parent_dept_id": null,
+      "manager_id": null,
+      "budget": null,
+      "location": null
+    },
+    {
+      "dept_id": 23,
+      "dept_name": "dept_name_1",
+      "parent_dept_id": -1,
+      "manager_id": 1,
+      "budget": "0",
+      "location": "location_1"
+    },
+    {
+      "dept_id": 24,
+      "dept_name": "dept_name_2",
+      "parent_dept_id": 2,
+      "manager_id": 1,
+      "budget": "0",
+      "location": "location_2"
+    }
+  ],
+  "ent_employees": [
+    {
+      "emp_id": 1,
+      "dept_id": 999003,
+      "name": "name_0",
+      "email": "synthetic1@example.invalid",
+      "position": null,
+      "hire_date": "2025-01-01",
+      "salary": null,
+      "bonus": null,
+      "performance_score": null,
+      "status": null
+    },
+    {
+      "emp_id": 2,
+      "dept_id": 1,
+      "name": "name_1",
+      "email": "synthetic2@example.invalid",
+      "position": "position_1",
+      "hire_date": "2025-02-02",
+      "salary": "1",
+      "bonus": "1",
+      "performance_score": "1",
+      "status": "TERMINATED"
+    },
+    {
+      "emp_id": 3,
+      "dept_id": 1,
+      "name": "name_2",
+      "email": "synthetic3@example.invalid",
+      "position": "position_2",
+      "hire_date": "2025-03-03",
+      "salary": "0",
+      "bonus": "0",
+      "performance_score": "0",
+      "status": "ACTIVE"
+    },
+    {
+      "emp_id": 4,
+      "dept_id": 999003,
+      "name": "name_0",
+      "email": "synthetic4@example.invalid",
+      "position": null,
+      "hire_date": "2025-04-04",
+      "salary": null,
+      "bonus": null,
+      "performance_score": null,
+      "status": null
+    },
+    {
+      "emp_id": 5,
+      "dept_id": 1,
+      "name": "name_1",
+      "email": "synthetic5@example.invalid",
+      "position": "position_1",
+      "hire_date": "2025-05-05",
+      "salary": "-1",
+      "bonus": "-1",
+      "performance_score": "-1",
+      "status": "TERMINATED"
+    },
+    {
+      "emp_id": 6,
+      "dept_id": 1,
+      "name": "name_2",
+      "email": "synthetic6@example.invalid",
+      "position": "position_2",
+      "hire_date": "2025-06-06",
+      "salary": "1",
+      "bonus": "1",
+      "performance_score": "1",
+      "status": "ACTIVE"
+    },
+    {
+      "emp_id": 7,
+      "dept_id": 999003,
+      "name": "name_0",
+      "email": "synthetic7@example.invalid",
+      "position": null,
+      "hire_date": "2025-01-07",
+      "salary": null,
+      "bonus": null,
+      "performance_score": null,
+      "status": null
+    },
+    {
+      "emp_id": 8,
+      "dept_id": 1,
+      "name": "name_1",
+      "email": "synthetic8@example.invalid",
+      "position": "position_1",
+      "hire_date": "2025-02-08",
+      "salary": "0",
+      "bonus": "0",
+      "performance_score": "0",
+      "status": "TERMINATED"
+    },
+    {
+      "emp_id": 9,
+      "dept_id": 1,
+      "name": "name_2",
+      "email": "synthetic9@example.invalid",
+      "position": "position_2",
+      "hire_date": "2025-03-09",
+      "salary": "-1",
+      "bonus": "-1",
+      "performance_score": "-1",
+      "status": "ACTIVE"
+    },
+    {
+      "emp_id": 10,
+      "dept_id": 999003,
+      "name": "name_0",
+      "email": "synthetic10@example.invalid",
+      "position": null,
+      "hire_date": "2025-04-10",
+      "salary": null,
+      "bonus": null,
+      "performance_score": null,
+      "status": null
+    },
+    {
+      "emp_id": 11,
+      "dept_id": 1,
+      "name": "name_1",
+      "email": "synthetic11@example.invalid",
+      "position": null,
+      "hire_date": "2025-05-11",
+      "salary": "0",
+      "bonus": "0",
+      "performance_score": "0",
+      "status": "TERMINATED"
+    },
+    {
+      "emp_id": 12,
+      "dept_id": 1,
+      "name": "name_2",
+      "email": "synthetic12@example.invalid",
+      "position": "position_2",
+      "hire_date": "2025-06-12",
+      "salary": "0",
+      "bonus": "0",
+      "performance_score": "0",
+      "status": "ACTIVE"
+    },
+    {
+      "emp_id": 13,
+      "dept_id": 999003,
+      "name": "name_0",
+      "email": "synthetic13@example.invalid",
+      "position": null,
+      "hire_date": "2025-01-13",
+      "salary": null,
+      "bonus": null,
+      "performance_score": null,
+      "status": null
+    },
+    {
+      "emp_id": 14,
+      "dept_id": 1,
+      "name": "name_1",
+      "email": "synthetic14@example.invalid",
+      "position": "position_1",
+      "hire_date": "2025-02-14",
+      "salary": "1",
+      "bonus": "1",
+      "performance_score": "1",
+      "status": "TERMINATED"
+    },
+    {
+      "emp_id": 15,
+      "dept_id": 1,
+      "name": "name_2",
+      "email": "synthetic15@example.invalid",
+      "position": "position_2",
+      "hire_date": "2025-03-15",
+      "salary": "0",
+      "bonus": "0",
+      "performance_score": "0",
+      "status": "ACTIVE"
+    },
+    {
+      "emp_id": 16,
+      "dept_id": 999003,
+      "name": "name_0",
+      "email": "synthetic16@example.invalid",
+      "position": null,
+      "hire_date": "2025-04-16",
+      "salary": null,
+      "bonus": null,
+      "performance_score": null,
+      "status": null
+    },
+    {
+      "emp_id": 17,
+      "dept_id": 1,
+      "name": "name_1",
+      "email": "synthetic17@example.invalid",
+      "position": "position_1",
+      "hire_date": "2025-05-17",
+      "salary": "-1",
+      "bonus": "-1",
+      "performance_score": "-1",
+      "status": "TERMINATED"
+    },
+    {
+      "emp_id": 18,
+      "dept_id": 1,
+      "name": "name_2",
+      "email": "synthetic18@example.invalid",
+      "position": "position_2",
+      "hire_date": "2025-06-18",
+      "salary": "1",
+      "bonus": "1",
+      "performance_score": "1",
+      "status": "ACTIVE"
+    },
+    {
+      "emp_id": 19,
+      "dept_id": 999003,
+      "name": "name_0",
+      "email": "synthetic19@example.invalid",
+      "position": null,
+      "hire_date": "2025-01-19",
+      "salary": null,
+      "bonus": null,
+      "performance_score": null,
+      "status": null
+    },
+    {
+      "emp_id": 20,
+      "dept_id": 1,
+      "name": "name_1",
+      "email": "synthetic20@example.invalid",
+      "position": "position_1",
+      "hire_date": "2025-02-20",
+      "salary": "0",
+      "bonus": "0",
+      "performance_score": "0",
+      "status": "TERMINATED"
+    },
+    {
+      "emp_id": 21,
+      "dept_id": 1,
+      "name": "name_2",
+      "email": "synthetic21@example.invalid",
+      "position": null,
+      "hire_date": "2025-03-01",
+      "salary": "-1",
+      "bonus": "-1",
+      "performance_score": "-1",
+      "status": "ACTIVE"
+    },
+    {
+      "emp_id": 22,
+      "dept_id": 999003,
+      "name": "name_0",
+      "email": "synthetic22@example.invalid",
+      "position": null,
+      "hire_date": "2025-04-02",
+      "salary": null,
+      "bonus": null,
+      "performance_score": null,
+      "status": null
+    },
+    {
+      "emp_id": 23,
+      "dept_id": 1,
+      "name": "name_1",
+      "email": "synthetic23@example.invalid",
+      "position": "position_1",
+      "hire_date": "2025-05-03",
+      "salary": "0",
+      "bonus": "0",
+      "performance_score": "0",
+      "status": "TERMINATED"
+    },
+    {
+      "emp_id": 24,
+      "dept_id": 1,
+      "name": "name_2",
+      "email": "synthetic24@example.invalid",
+      "position": "position_2",
+      "hire_date": "2025-06-04",
+      "salary": "0",
+      "bonus": "0",
+      "performance_score": "0",
+      "status": "ACTIVE"
+    }
+  ],
+  "ent_projects": [
+    {
+      "project_id": 1,
+      "project_name": "project_name_0",
+      "dept_id": 999003,
+      "lead_emp_id": null,
+      "start_date": null,
+      "end_date": null,
+      "budget": null,
+      "status": null
+    },
+    {
+      "project_id": 2,
+      "project_name": "project_name_1",
+      "dept_id": 1,
+      "lead_emp_id": 0,
+      "start_date": "2025-02-02",
+      "end_date": "2025-02-02",
+      "budget": "1",
+      "status": "COMPLETED"
+    },
+    {
+      "project_id": 3,
+      "project_name": "project_name_2",
+      "dept_id": 1,
+      "lead_emp_id": -1,
+      "start_date": "2025-03-03",
+      "end_date": "2025-03-03",
+      "budget": "0",
+      "status": "CANCELLED"
+    },
+    {
+      "project_id": 4,
+      "project_name": "project_name_0",
+      "dept_id": 999003,
+      "lead_emp_id": null,
+      "start_date": null,
+      "end_date": null,
+      "budget": null,
+      "status": null
+    },
+    {
+      "project_id": 5,
+      "project_name": "project_name_1",
+      "dept_id": 1,
+      "lead_emp_id": 2,
+      "start_date": "2025-05-05",
+      "end_date": "2025-05-05",
+      "budget": "-1",
+      "status": "ACTIVE"
+    },
+    {
+      "project_id": 6,
+      "project_name": "project_name_2",
+      "dept_id": 1,
+      "lead_emp_id": 5,
+      "start_date": "2025-06-06",
+      "end_date": "2025-06-06",
+      "budget": "1",
+      "status": "COMPLETED"
+    },
+    {
+      "project_id": 7,
+      "project_name": "project_name_0",
+      "dept_id": 999003,
+      "lead_emp_id": null,
+      "start_date": null,
+      "end_date": null,
+      "budget": null,
+      "status": null
+    },
+    {
+      "project_id": 8,
+      "project_name": "project_name_1",
+      "dept_id": 1,
+      "lead_emp_id": -1,
+      "start_date": "2025-02-08",
+      "end_date": "2025-02-08",
+      "budget": "0",
+      "status": "PLANNING"
+    },
+    {
+      "project_id": 9,
+      "project_name": "project_name_2",
+      "dept_id": 1,
+      "lead_emp_id": 2,
+      "start_date": "2025-03-09",
+      "end_date": "2025-03-09",
+      "budget": "-1",
+      "status": "ACTIVE"
+    },
+    {
+      "project_id": 10,
+      "project_name": "project_name_0",
+      "dept_id": 999003,
+      "lead_emp_id": null,
+      "start_date": null,
+      "end_date": null,
+      "budget": null,
+      "status": null
+    },
+    {
+      "project_id": 11,
+      "project_name": "project_name_1",
+      "dept_id": 1,
+      "lead_emp_id": 5,
+      "start_date": null,
+      "end_date": null,
+      "budget": "0",
+      "status": "CANCELLED"
+    },
+    {
+      "project_id": 12,
+      "project_name": "project_name_2",
+      "dept_id": 1,
+      "lead_emp_id": 0,
+      "start_date": "2025-06-12",
+      "end_date": "2025-06-12",
+      "budget": "0",
+      "status": "PLANNING"
+    },
+    {
+      "project_id": 13,
+      "project_name": "project_name_0",
+      "dept_id": 999003,
+      "lead_emp_id": null,
+      "start_date": null,
+      "end_date": null,
+      "budget": null,
+      "status": null
+    },
+    {
+      "project_id": 14,
+      "project_name": "project_name_1",
+      "dept_id": 1,
+      "lead_emp_id": 2,
+      "start_date": "2025-02-14",
+      "end_date": "2025-02-14",
+      "budget": "1",
+      "status": "COMPLETED"
+    },
+    {
+      "project_id": 15,
+      "project_name": "project_name_2",
+      "dept_id": 1,
+      "lead_emp_id": 2,
+      "start_date": "2025-03-15",
+      "end_date": "2025-03-15",
+      "budget": "0",
+      "status": "CANCELLED"
+    },
+    {
+      "project_id": 16,
+      "project_name": "project_name_0",
+      "dept_id": 999003,
+      "lead_emp_id": null,
+      "start_date": null,
+      "end_date": null,
+      "budget": null,
+      "status": null
+    },
+    {
+      "project_id": 17,
+      "project_name": "project_name_1",
+      "dept_id": 1,
+      "lead_emp_id": 0,
+      "start_date": "2025-05-17",
+      "end_date": "2025-05-17",
+      "budget": "-1",
+      "status": "ACTIVE"
+    },
+    {
+      "project_id": 18,
+      "project_name": "project_name_2",
+      "dept_id": 1,
+      "lead_emp_id": -1,
+      "start_date": "2025-06-18",
+      "end_date": "2025-06-18",
+      "budget": "1",
+      "status": "COMPLETED"
+    },
+    {
+      "project_id": 19,
+      "project_name": "project_name_0",
+      "dept_id": 999003,
+      "lead_emp_id": null,
+      "start_date": null,
+      "end_date": null,
+      "budget": null,
+      "status": null
+    },
+    {
+      "project_id": 20,
+      "project_name": "project_name_1",
+      "dept_id": 1,
+      "lead_emp_id": 2,
+      "start_date": "2025-02-20",
+      "end_date": "2025-02-20",
+      "budget": "0",
+      "status": "PLANNING"
+    },
+    {
+      "project_id": 21,
+      "project_name": "project_name_2",
+      "dept_id": 1,
+      "lead_emp_id": 5,
+      "start_date": null,
+      "end_date": null,
+      "budget": "-1",
+      "status": "ACTIVE"
+    },
+    {
+      "project_id": 22,
+      "project_name": "project_name_0",
+      "dept_id": 999003,
+      "lead_emp_id": null,
+      "start_date": null,
+      "end_date": null,
+      "budget": null,
+      "status": null
+    },
+    {
+      "project_id": 23,
+      "project_name": "project_name_1",
+      "dept_id": 1,
+      "lead_emp_id": -1,
+      "start_date": "2025-05-03",
+      "end_date": "2025-05-03",
+      "budget": "0",
+      "status": "CANCELLED"
+    },
+    {
+      "project_id": 24,
+      "project_name": "project_name_2",
+      "dept_id": 1,
+      "lead_emp_id": 2,
+      "start_date": "2025-06-04",
+      "end_date": "2025-06-04",
+      "budget": "0",
+      "status": "PLANNING"
+    }
+  ],
+  "ent_project_assignments": [
+    {
+      "assignment_id": 1,
+      "project_id": 999003,
+      "emp_id": 999003,
+      "role": null,
+      "assigned_at": null,
+      "hours_allocated": null
+    },
+    {
+      "assignment_id": 2,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "CONSULTANT",
+      "assigned_at": "2025-02-02 12:30:00",
+      "hours_allocated": 0
+    },
+    {
+      "assignment_id": 3,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "LEAD",
+      "assigned_at": "2025-03-03 12:30:00",
+      "hours_allocated": -1
+    },
+    {
+      "assignment_id": 4,
+      "project_id": 999003,
+      "emp_id": 999003,
+      "role": null,
+      "assigned_at": null,
+      "hours_allocated": null
+    },
+    {
+      "assignment_id": 5,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "CONSULTANT",
+      "assigned_at": "2025-05-05 12:30:00",
+      "hours_allocated": 2
+    },
+    {
+      "assignment_id": 6,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "LEAD",
+      "assigned_at": "2025-06-06 12:30:00",
+      "hours_allocated": 5
+    },
+    {
+      "assignment_id": 7,
+      "project_id": 999003,
+      "emp_id": 999003,
+      "role": null,
+      "assigned_at": null,
+      "hours_allocated": null
+    },
+    {
+      "assignment_id": 8,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "CONSULTANT",
+      "assigned_at": "2025-02-08 12:30:00",
+      "hours_allocated": -1
+    },
+    {
+      "assignment_id": 9,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "LEAD",
+      "assigned_at": "2025-03-09 12:30:00",
+      "hours_allocated": 2
+    },
+    {
+      "assignment_id": 10,
+      "project_id": 999003,
+      "emp_id": 999003,
+      "role": null,
+      "assigned_at": null,
+      "hours_allocated": null
+    },
+    {
+      "assignment_id": 11,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "CONSULTANT",
+      "assigned_at": null,
+      "hours_allocated": 5
+    },
+    {
+      "assignment_id": 12,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "LEAD",
+      "assigned_at": "2025-06-12 12:30:00",
+      "hours_allocated": 0
+    },
+    {
+      "assignment_id": 13,
+      "project_id": 999003,
+      "emp_id": 999003,
+      "role": null,
+      "assigned_at": null,
+      "hours_allocated": null
+    },
+    {
+      "assignment_id": 14,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "CONSULTANT",
+      "assigned_at": "2025-02-14 12:30:00",
+      "hours_allocated": 2
+    },
+    {
+      "assignment_id": 15,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "LEAD",
+      "assigned_at": "2025-03-15 12:30:00",
+      "hours_allocated": 2
+    },
+    {
+      "assignment_id": 16,
+      "project_id": 999003,
+      "emp_id": 999003,
+      "role": null,
+      "assigned_at": null,
+      "hours_allocated": null
+    },
+    {
+      "assignment_id": 17,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "CONSULTANT",
+      "assigned_at": "2025-05-17 12:30:00",
+      "hours_allocated": 0
+    },
+    {
+      "assignment_id": 18,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "LEAD",
+      "assigned_at": "2025-06-18 12:30:00",
+      "hours_allocated": -1
+    },
+    {
+      "assignment_id": 19,
+      "project_id": 999003,
+      "emp_id": 999003,
+      "role": null,
+      "assigned_at": null,
+      "hours_allocated": null
+    },
+    {
+      "assignment_id": 20,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "CONSULTANT",
+      "assigned_at": "2025-02-20 12:30:00",
+      "hours_allocated": 2
+    },
+    {
+      "assignment_id": 21,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "LEAD",
+      "assigned_at": null,
+      "hours_allocated": 5
+    },
+    {
+      "assignment_id": 22,
+      "project_id": 999003,
+      "emp_id": 999003,
+      "role": null,
+      "assigned_at": null,
+      "hours_allocated": null
+    },
+    {
+      "assignment_id": 23,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "CONSULTANT",
+      "assigned_at": "2025-05-03 12:30:00",
+      "hours_allocated": -1
+    },
+    {
+      "assignment_id": 24,
+      "project_id": 1,
+      "emp_id": 1,
+      "role": "LEAD",
+      "assigned_at": "2025-06-04 12:30:00",
+      "hours_allocated": 2
+    }
+  ],
+  "ent_salary_history": [
+    {
+      "record_id": 1,
+      "emp_id": 999003,
+      "effective_date": "2025-01-01",
+      "base_salary": "-1",
+      "bonus": null,
+      "adjustment_reason": null,
+      "approved_by": null
+    },
+    {
+      "record_id": 2,
+      "emp_id": 1,
+      "effective_date": "2025-02-02",
+      "base_salary": "1",
+      "bonus": "1",
+      "adjustment_reason": "adjustment_r_1",
+      "approved_by": 0
+    },
+    {
+      "record_id": 3,
+      "emp_id": 1,
+      "effective_date": "2025-03-03",
+      "base_salary": "0",
+      "bonus": "0",
+      "adjustment_reason": "adjustment_r_2",
+      "approved_by": -1
+    },
+    {
+      "record_id": 4,
+      "emp_id": 999003,
+      "effective_date": "2025-04-04",
+      "base_salary": "0",
+      "bonus": null,
+      "adjustment_reason": null,
+      "approved_by": null
+    },
+    {
+      "record_id": 5,
+      "emp_id": 1,
+      "effective_date": "2025-05-05",
+      "base_salary": "-1",
+      "bonus": "-1",
+      "adjustment_reason": "adjustment_r_1",
+      "approved_by": 2
+    },
+    {
+      "record_id": 6,
+      "emp_id": 1,
+      "effective_date": "2025-06-06",
+      "base_salary": "1",
+      "bonus": "1",
+      "adjustment_reason": "adjustment_r_2",
+      "approved_by": 5
+    },
+    {
+      "record_id": 7,
+      "emp_id": 999003,
+      "effective_date": "2025-01-07",
+      "base_salary": "0",
+      "bonus": null,
+      "adjustment_reason": null,
+      "approved_by": null
+    },
+    {
+      "record_id": 8,
+      "emp_id": 1,
+      "effective_date": "2025-02-08",
+      "base_salary": "0",
+      "bonus": "0",
+      "adjustment_reason": "adjustment_r_1",
+      "approved_by": -1
+    },
+    {
+      "record_id": 9,
+      "emp_id": 1,
+      "effective_date": "2025-03-09",
+      "base_salary": "-1",
+      "bonus": "-1",
+      "adjustment_reason": "adjustment_r_2",
+      "approved_by": 2
+    },
+    {
+      "record_id": 10,
+      "emp_id": 999003,
+      "effective_date": "2025-04-10",
+      "base_salary": "1",
+      "bonus": null,
+      "adjustment_reason": null,
+      "approved_by": null
+    },
+    {
+      "record_id": 11,
+      "emp_id": 1,
+      "effective_date": "2025-05-11",
+      "base_salary": "0",
+      "bonus": "0",
+      "adjustment_reason": null,
+      "approved_by": 5
+    },
+    {
+      "record_id": 12,
+      "emp_id": 1,
+      "effective_date": "2025-06-12",
+      "base_salary": "0",
+      "bonus": "0",
+      "adjustment_reason": "adjustment_r_2",
+      "approved_by": 0
+    },
+    {
+      "record_id": 13,
+      "emp_id": 999003,
+      "effective_date": "2025-01-13",
+      "base_salary": "-1",
+      "bonus": null,
+      "adjustment_reason": null,
+      "approved_by": null
+    },
+    {
+      "record_id": 14,
+      "emp_id": 1,
+      "effective_date": "2025-02-14",
+      "base_salary": "1",
+      "bonus": "1",
+      "adjustment_reason": "adjustment_r_1",
+      "approved_by": 2
+    },
+    {
+      "record_id": 15,
+      "emp_id": 1,
+      "effective_date": "2025-03-15",
+      "base_salary": "0",
+      "bonus": "0",
+      "adjustment_reason": "adjustment_r_2",
+      "approved_by": 2
+    },
+    {
+      "record_id": 16,
+      "emp_id": 999003,
+      "effective_date": "2025-04-16",
+      "base_salary": "0",
+      "bonus": null,
+      "adjustment_reason": null,
+      "approved_by": null
+    },
+    {
+      "record_id": 17,
+      "emp_id": 1,
+      "effective_date": "2025-05-17",
+      "base_salary": "-1",
+      "bonus": "-1",
+      "adjustment_reason": "adjustment_r_1",
+      "approved_by": 0
+    },
+    {
+      "record_id": 18,
+      "emp_id": 1,
+      "effective_date": "2025-06-18",
+      "base_salary": "1",
+      "bonus": "1",
+      "adjustment_reason": "adjustment_r_2",
+      "approved_by": -1
+    },
+    {
+      "record_id": 19,
+      "emp_id": 999003,
+      "effective_date": "2025-01-19",
+      "base_salary": "0",
+      "bonus": null,
+      "adjustment_reason": null,
+      "approved_by": null
+    },
+    {
+      "record_id": 20,
+      "emp_id": 1,
+      "effective_date": "2025-02-20",
+      "base_salary": "0",
+      "bonus": "0",
+      "adjustment_reason": "adjustment_r_1",
+      "approved_by": 2
+    },
+    {
+      "record_id": 21,
+      "emp_id": 1,
+      "effective_date": "2025-03-01",
+      "base_salary": "-1",
+      "bonus": "-1",
+      "adjustment_reason": null,
+      "approved_by": 5
+    },
+    {
+      "record_id": 22,
+      "emp_id": 999003,
+      "effective_date": "2025-04-02",
+      "base_salary": "1",
+      "bonus": null,
+      "adjustment_reason": null,
+      "approved_by": null
+    },
+    {
+      "record_id": 23,
+      "emp_id": 1,
+      "effective_date": "2025-05-03",
+      "base_salary": "0",
+      "bonus": "0",
+      "adjustment_reason": "adjustment_r_1",
+      "approved_by": -1
+    },
+    {
+      "record_id": 24,
+      "emp_id": 1,
+      "effective_date": "2025-06-04",
+      "base_salary": "0",
+      "bonus": "0",
+      "adjustment_reason": "adjustment_r_2",
+      "approved_by": 2
+    }
+  ]
+}

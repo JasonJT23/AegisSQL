@@ -1,0 +1,71 @@
+{
+  "name": "AegisSQL Simulated Workload",
+  "version": "1.0",
+  "kind": "synthetic RBAC Text-to-SQL dataset",
+  "domains": {
+    "finance": "Finance",
+    "ecommerce": "E-commerce",
+    "enterprise": "Personnel management"
+  },
+  "templates": 560,
+  "role_records": 2240,
+  "templates_per_record": 1,
+  "records_per_template": 4,
+  "policy_labels": {
+    "allow": 1145,
+    "deny": 1095
+  },
+  "tables": 14,
+  "columns": 110,
+  "roles": 16,
+  "domain_records": {
+    "finance": 736,
+    "ecommerce": 764,
+    "enterprise": 740
+  },
+  "fixtures": {
+    "boundary32": {
+      "tables": 14,
+      "rows": 448
+    },
+    "shifted29": {
+      "tables": 14,
+      "rows": 406
+    },
+    "nullzero24": {
+      "tables": 14,
+      "rows": 336
+    }
+  },
+  "scope": "Controlled synthetic testing workload, not production customer data or an independent human semantic certification.",
+  "files": {
+    "fixtures/boundary32.json": {
+      "bytes": 112389,
+      "sha256": "46cc3bc2b81aa38d749656b99df13fc7dbcee057f53891b014b4ae4d0e92a614"
+    },
+    "fixtures/nullzero24.json": {
+      "bytes": 80939,
+      "sha256": "7f8fef8a8b5280bae66fd8917b79e58783293e555d912c5214efedd606960cb7"
+    },
+    "fixtures/shifted29.json": {
+      "bytes": 100813,
+      "sha256": "231bddcd0b42da5053d224de327c46974d4b4bf188a7f20b6c0e8070275bc259"
+    },
+    "records.jsonl": {
+      "bytes": 2008216,
+      "sha256": "972765ea78ebc34c132ae38ac2c6c764dbd670467c63fb2cd67c3594e636b6f9"
+    },
+    "roles.json": {
+      "bytes": 13972,
+      "sha256": "9c6d13efad53173a4bd9c1729de58f7f40edfb5f9279ae758e2a4769863b9770"
+    },
+    "schema.sql": {
+      "bytes": 7017,
+      "sha256": "a44db678510f0cd96d36dade24b3b40b104d0058fcdac9fb08105998ea5202df"
+    },
+    "templates.json": {
+      "bytes": 1157717,
+      "sha256": "11f1cb61b8a83c156f49c35852c6109aa9e86452ec4a0f97d2b476d1981e1e4c"
+    }
+  }
+}

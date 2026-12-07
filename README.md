@@ -116,6 +116,7 @@ RBAC downloads include questions, role policies, and labels:
 |---|---:|---:|---|
 | Spider-RBAC | 6,926 | 3,683 / 3,243 | [JSON](https://huggingface.co/datasets/sharkiefff/RBAC-Text2SQL-Benchmark/resolve/main/spider/column_level_rbac_dataset_spider_v3_no_sm.json?download=true) |
 | BIRD-RBAC | 10,175 | 3,596 / 6,579 | [JSON](https://huggingface.co/datasets/sharkiefff/RBAC-Text2SQL-Benchmark/resolve/main/bird/column_level_rbac_dataset_bird_v3_no_sm.json?download=true) |
+| Simulated industrial workload | 2,240 | 1,145 / 1,095 | [Files](data/simulated_workload) / [ZIP](https://github.com/JasonJT23/AegisSQL/releases/download/simulated-workload-v1/simulated-workload-v1.zip) |
 
 [Dataset card](https://huggingface.co/datasets/sharkiefff/RBAC-Text2SQL-Benchmark) · [Upstream code and evaluation harness](https://github.com/2020dfff/RBAC-Text2SQL-Benchmark). Obtain the corresponding database files from [Spider](https://github.com/taoyds/spider) and [BIRD](https://bird-bench.github.io/); the RBAC JSON files are not database backups.
 
@@ -126,6 +127,8 @@ hf download sharkiefff/RBAC-Text2SQL-Benchmark --repo-type dataset --include 'sp
 ```
 
 PIDG training has 2,458 examples in `data/pidg_train.jsonl`. The walkthrough uses a three-row database, not the full benchmark.
+
+The simulated dataset includes 560 templates, symbolic grants, Gold SQL, schema, and three synthetic fixtures. Validate with `python scripts/load_simulated_workload.py`; add `--execute` to import one fixture into a fresh OceanBase test namespace. See its [dataset guide](data/simulated_workload/README.md).
 
 ## Repository Structure
 

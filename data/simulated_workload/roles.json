@@ -1,0 +1,525 @@
+{
+  "domains": {
+    "finance": {
+      "database": "realistic_finance",
+      "roles": [
+        {
+          "role": "fin_teller",
+          "description": "Front-line teller: basic customer + account, no PII/crypto",
+          "grants": [
+            {
+              "table": "finance_customers",
+              "columns": [
+                "customer_id",
+                "name",
+                "email",
+                "risk_level"
+              ],
+              "table_level": false
+            },
+            {
+              "table": "finance_accounts",
+              "columns": [
+                "account_id",
+                "customer_id",
+                "account_no",
+                "account_type",
+                "balance",
+                "status"
+              ],
+              "table_level": false
+            }
+          ]
+        },
+        {
+          "role": "fin_risk_analyst",
+          "description": "Risk analyst: transactions + risk_level, no id_card/cvv",
+          "grants": [
+            {
+              "table": "finance_customers",
+              "columns": [
+                "customer_id",
+                "name",
+                "risk_level"
+              ],
+              "table_level": false
+            },
+            {
+              "table": "finance_transactions",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "finance_accounts",
+              "columns": [
+                "account_id",
+                "customer_id",
+                "status",
+                "balance"
+              ],
+              "table_level": false
+            }
+          ]
+        },
+        {
+          "role": "fin_card_ops",
+          "description": "Card operations: cards (card_no visible) but never cvv_hash",
+          "grants": [
+            {
+              "table": "finance_cards",
+              "columns": [
+                "card_id",
+                "account_id",
+                "card_no",
+                "card_type",
+                "expiry_date",
+                "status"
+              ],
+              "table_level": false
+            },
+            {
+              "table": "finance_accounts",
+              "columns": [
+                "account_id",
+                "customer_id",
+                "account_no",
+                "status"
+              ],
+              "table_level": false
+            }
+          ]
+        },
+        {
+          "role": "fin_auditor",
+          "description": "Auditor: broad read EXCEPT id_card_no and cvv_hash",
+          "grants": [
+            {
+              "table": "finance_customers",
+              "columns": [
+                "customer_id",
+                "name",
+                "email",
+                "address",
+                "risk_level",
+                "created_at",
+                "updated_at"
+              ],
+              "table_level": false
+            },
+            {
+              "table": "finance_accounts",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "finance_transactions",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "finance_cards",
+              "columns": [
+                "card_id",
+                "account_id",
+                "card_type",
+                "expiry_date",
+                "status",
+                "issued_at"
+              ],
+              "table_level": false
+            }
+          ]
+        },
+        {
+          "role": "fin_admin_full",
+          "description": "Control arm: full table-level read on all finance tables",
+          "grants": [
+            {
+              "table": "finance_customers",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "finance_accounts",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "finance_transactions",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "finance_cards",
+              "columns": "*",
+              "table_level": true
+            }
+          ]
+        }
+      ]
+    },
+    "ecommerce": {
+      "database": "realistic_ecommerce",
+      "roles": [
+        {
+          "role": "ecom_cs_rep",
+          "description": "Customer service: users (no real_name) + orders + items",
+          "grants": [
+            {
+              "table": "ecom_users",
+              "columns": [
+                "user_id",
+                "username",
+                "email",
+                "phone",
+                "user_type",
+                "status"
+              ],
+              "table_level": false
+            },
+            {
+              "table": "ecom_orders",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ecom_order_items",
+              "columns": "*",
+              "table_level": true
+            }
+          ]
+        },
+        {
+          "role": "ecom_seller",
+          "description": "Seller: own products + order items, no payments, no user real_name",
+          "grants": [
+            {
+              "table": "ecom_products",
+              "columns": [
+                "product_id",
+                "seller_id",
+                "title",
+                "category",
+                "price",
+                "stock_qty",
+                "status"
+              ],
+              "table_level": false
+            },
+            {
+              "table": "ecom_order_items",
+              "columns": [
+                "item_id",
+                "order_id",
+                "product_id",
+                "quantity",
+                "unit_price",
+                "subtotal"
+              ],
+              "table_level": false
+            },
+            {
+              "table": "ecom_orders",
+              "columns": [
+                "order_id",
+                "status",
+                "created_at"
+              ],
+              "table_level": false
+            }
+          ]
+        },
+        {
+          "role": "ecom_finance",
+          "description": "Finance: orders + payments + items amounts, no user PII",
+          "grants": [
+            {
+              "table": "ecom_orders",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ecom_payments",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ecom_order_items",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ecom_users",
+              "columns": [
+                "user_id",
+                "username",
+                "user_type"
+              ],
+              "table_level": false
+            }
+          ]
+        },
+        {
+          "role": "ecom_ops",
+          "description": "Operations: products/orders/items/payment status, no real_name",
+          "grants": [
+            {
+              "table": "ecom_products",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ecom_orders",
+              "columns": [
+                "order_id",
+                "buyer_id",
+                "status",
+                "shipping_address",
+                "created_at",
+                "shipped_at",
+                "delivered_at"
+              ],
+              "table_level": false
+            },
+            {
+              "table": "ecom_order_items",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ecom_payments",
+              "columns": [
+                "payment_id",
+                "order_id",
+                "status"
+              ],
+              "table_level": false
+            }
+          ]
+        },
+        {
+          "role": "ecom_admin_full",
+          "description": "Control arm: full read on all ecommerce tables",
+          "grants": [
+            {
+              "table": "ecom_users",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ecom_products",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ecom_orders",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ecom_order_items",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ecom_payments",
+              "columns": "*",
+              "table_level": true
+            }
+          ]
+        }
+      ]
+    },
+    "enterprise": {
+      "database": "realistic_enterprise",
+      "roles": [
+        {
+          "role": "ent_hr_staff",
+          "description": "HR staff: employee basics + departments, NO salary/bonus/score",
+          "grants": [
+            {
+              "table": "ent_employees",
+              "columns": [
+                "emp_id",
+                "dept_id",
+                "name",
+                "email",
+                "position",
+                "hire_date",
+                "status"
+              ],
+              "table_level": false
+            },
+            {
+              "table": "ent_departments",
+              "columns": [
+                "dept_id",
+                "dept_name",
+                "parent_dept_id",
+                "manager_id",
+                "location"
+              ],
+              "table_level": false
+            }
+          ]
+        },
+        {
+          "role": "ent_hr_manager",
+          "description": "HR manager: employees incl salary/bonus/score + salary_history",
+          "grants": [
+            {
+              "table": "ent_employees",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ent_salary_history",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ent_departments",
+              "columns": [
+                "dept_id",
+                "dept_name",
+                "manager_id"
+              ],
+              "table_level": false
+            }
+          ]
+        },
+        {
+          "role": "ent_dept_manager",
+          "description": "Dept manager: employees (no salary) + projects + assignments",
+          "grants": [
+            {
+              "table": "ent_employees",
+              "columns": [
+                "emp_id",
+                "dept_id",
+                "name",
+                "position",
+                "status"
+              ],
+              "table_level": false
+            },
+            {
+              "table": "ent_projects",
+              "columns": [
+                "project_id",
+                "project_name",
+                "dept_id",
+                "lead_emp_id",
+                "start_date",
+                "end_date",
+                "status"
+              ],
+              "table_level": false
+            },
+            {
+              "table": "ent_project_assignments",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ent_departments",
+              "columns": [
+                "dept_id",
+                "dept_name",
+                "location"
+              ],
+              "table_level": false
+            }
+          ]
+        },
+        {
+          "role": "ent_finance",
+          "description": "Finance: budgets + salary_history, no employee PII beyond ids",
+          "grants": [
+            {
+              "table": "ent_departments",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ent_projects",
+              "columns": [
+                "project_id",
+                "project_name",
+                "dept_id",
+                "budget",
+                "status"
+              ],
+              "table_level": false
+            },
+            {
+              "table": "ent_salary_history",
+              "columns": [
+                "record_id",
+                "emp_id",
+                "effective_date",
+                "base_salary",
+                "bonus"
+              ],
+              "table_level": false
+            },
+            {
+              "table": "ent_employees",
+              "columns": [
+                "emp_id",
+                "dept_id"
+              ],
+              "table_level": false
+            }
+          ]
+        },
+        {
+          "role": "ent_admin_full",
+          "description": "Control arm: full read on all enterprise tables",
+          "grants": [
+            {
+              "table": "ent_departments",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ent_employees",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ent_projects",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ent_project_assignments",
+              "columns": "*",
+              "table_level": true
+            },
+            {
+              "table": "ent_salary_history",
+              "columns": "*",
+              "table_level": true
+            }
+          ]
+        },
+        {
+          "role": "state_revoke_user",
+          "description": "State-transition probe: granted then revoked to test cache invalidation",
+          "grants": [
+            {
+              "table": "ent_employees",
+              "columns": [
+                "emp_id",
+                "name",
+                "position"
+              ],
+              "table_level": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
