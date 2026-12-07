@@ -16,13 +16,13 @@ VERIFIED_COMMIT is a placeholder, not an executable revision. The offline exampl
 
 ## Fine-tuned quick-test checkpoint
 
-The checkpoint archive is prepared; its public release is pending. Obtain the ZIP from the authors and install it locally:
+Download the [fine-tuned checkpoint](https://github.com/JasonJT23/AegisSQL/releases/tag/quick-test-v1) and install it locally:
 
 ```sh
-python scripts/download_checkpoint.py --archive /path/to/pidg-finetuned.zip
+python scripts/download_checkpoint.py
 ```
 
-The helper verifies the release archive and every extracted file against `models/registry.json`, then installs the adapter in `assets/pidg-finetuned/`. Both inference configurations use this directory by default. The base model is downloaded separately. This LoRA checkpoint is intended for simple functional tests, not a claim of reproducing the paper's experimental measurements.
+The release contains six transport parts of one approximately 600 MB ZIP. The helper downloads and combines them automatically, verifies every part, the complete archive, and every extracted file against `models/registry.json`, then installs the adapter in `assets/pidg-finetuned/`. Downloaded parts are retained for retry after a transfer failure and removed after successful installation. Both inference configurations use this directory by default. The base model is downloaded separately. This LoRA checkpoint is intended for simple functional tests, not a claim of reproducing the paper's experimental measurements.
 
 For an offline archive, use `python scripts/download_checkpoint.py --archive /path/to/pidg-finetuned.zip`. Existing matching files are retained; different existing files are not overwritten.
 

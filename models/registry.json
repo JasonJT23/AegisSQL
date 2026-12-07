@@ -108,7 +108,7 @@
     "name": "Fine-tuned PIDG checkpoint",
     "purpose": "quick_functional_test",
     "base_model": "Qwen/Qwen2.5-Coder-7B-Instruct",
-    "download_url": "https://github.com/JasonJT23/AegisSQL/releases/download/quick-test-v1/pidg-finetuned.zip",
+    "download_url": "https://github.com/JasonJT23/AegisSQL/releases/tag/quick-test-v1",
     "archive_sha256": "58a9c171f3c7e4ed4eb9f768938cd1a44fac396e3112da1f34bbf3cd88f01ea6",
     "archive_bytes": 599500305,
     "files": {
@@ -126,6 +126,46 @@
       }
     },
     "adapter_tensor_count": 392,
-    "publication_status": "pending"
+    "parts": [
+      {
+        "name": "pidg-finetuned.zip.part01",
+        "bytes": 100000000,
+        "sha256": "b12902dc1b83f344148f1d3a36ea0c647de3fd58d47aac731e43acfba1b3703b",
+        "url": "https://github.com/JasonJT23/AegisSQL/releases/download/quick-test-v1/pidg-finetuned.zip.part01"
+      },
+      {
+        "name": "pidg-finetuned.zip.part02",
+        "bytes": 100000000,
+        "sha256": "289450111fd363917b31de5a09292dd1bc2fbd8f193b9e2b96731349d243823c",
+        "url": "https://github.com/JasonJT23/AegisSQL/releases/download/quick-test-v1/pidg-finetuned.zip.part02"
+      },
+      {
+        "name": "pidg-finetuned.zip.part03",
+        "bytes": 100000000,
+        "sha256": "6758d881c9f31b913726e5abbfca45aff3dc8137958496613d0e4b26da2dac93",
+        "url": "https://github.com/JasonJT23/AegisSQL/releases/download/quick-test-v1/pidg-finetuned.zip.part03"
+      },
+      {
+        "name": "pidg-finetuned.zip.part04",
+        "bytes": 100000000,
+        "sha256": "9ab7636fded5fc3318e82eec19b46d38b54e5421a39bfa719475e6489ab57f9e",
+        "url": "https://github.com/JasonJT23/AegisSQL/releases/download/quick-test-v1/pidg-finetuned.zip.part04"
+      },
+      {
+        "name": "pidg-finetuned.zip.part05",
+        "bytes": 100000000,
+        "sha256": "2703cc8452a82dd053dcf6ac094ca18bb33a54fd0169d3bc9863d24fba3e60ad",
+        "url": "https://github.com/JasonJT23/AegisSQL/releases/download/quick-test-v1/pidg-finetuned.zip.part05"
+      },
+      {
+        "name": "pidg-finetuned.zip.part06",
+        "bytes": 99500305,
+        "sha256": "7be909abf0a29911a64f66aa331c090647e4660e92822eb0bb2460529b0d97ee",
+        "url": "https://github.com/JasonJT23/AegisSQL/releases/download/quick-test-v1/pidg-finetuned.zip.part06"
+      }
+    ],
+    "distribution": "split_zip",
+    "release_url": "https://github.com/JasonJT23/AegisSQL/releases/tag/quick-test-v1",
+    "publication_status": "published"
   }
 }

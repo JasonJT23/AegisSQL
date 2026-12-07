@@ -74,12 +74,12 @@ The setup helper uses the tenant administrator only for initialization. It then 
 
 ```bash
 hf download Qwen/Qwen2.5-Coder-7B-Instruct --local-dir assets/Qwen2.5-Coder-7B-Instruct
-python scripts/download_checkpoint.py --archive /path/to/pidg-finetuned.zip
+python scripts/download_checkpoint.py
 ```
 
-**Checkpoint availability:** the fine-tuned ZIP is prepared, but its public release is pending. Until it is published, obtain `pidg-finetuned.zip` from the authors and use `--archive` above. The helper verifies archive/file SHA-256 values and installs it in `assets/pidg-finetuned/`, already selected by the inference configurations. The base model is also required.
+The [fine-tuned checkpoint](https://github.com/JasonJT23/AegisSQL/releases/tag/quick-test-v1) is available in Releases (approximately 600 MB). The helper automatically downloads six transport parts, reconstructs the ZIP, verifies each part, the complete archive, and the extracted files with SHA-256, then installs the adapter in `assets/pidg-finetuned/`, already selected by the inference configurations. The base model is also required.
 
-The checkpoint is for **functional smoke tests**, not paper-measurement reproduction. See [model details](docs/PIDG_MODELS.md). Once the release is available, `python scripts/download_checkpoint.py` will download it automatically.
+The checkpoint is for **functional smoke tests**. See [model details](docs/PIDG_MODELS.md) for offline installation and experimental model provenance.
 
 ### 4. Configure the SQL API and run
 

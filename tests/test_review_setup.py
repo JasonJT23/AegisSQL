@@ -65,6 +65,36 @@ class CheckpointTests(unittest.TestCase):
                 checkpoint.install_archive(archive, target, record)
             self.assertEqual((target / "keep.txt").read_text(), "keep")
 
+    def test_transport_parts_reproduce_the_original_zip(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            archive, record = self.package(root)
+            payload = archive.read_bytes()
+            blocks = [payload[:17], payload[17:]]
+            parts = []
+            for index, block in enumerate(blocks):
+                name = "part" + str(index)
+                (root / name).write_bytes(block)
+                parts.append({"name": name, "bytes": len(block), "sha256": hashlib.sha256(block).hexdigest()})
+            combined = root / "combined.zip"
+            for part in parts:
+                part["url"] = (root / part["name"]).as_uri()
+            checkpoint.download_parts(root / "downloaded", parts)
+            checkpoint.assemble_parts(root / "downloaded", combined, parts, record["archive_sha256"])
+            self.assertEqual(combined.read_bytes(), payload)
+            writing = combined.with_name(combined.name + ".writing")
+            writing.write_bytes(b"existing")
+            with self.assertRaises(FileExistsError):
+                checkpoint.assemble_parts(root, combined, parts, record["archive_sha256"])
+            self.assertEqual(writing.read_bytes(), b"existing")
+            writing.unlink()
+            checkpoint.assemble_parts(root, combined, parts, record["archive_sha256"])
+            self.assertEqual(combined.read_bytes(), payload)
+            (root / "part0").write_bytes(b"corrupt")
+            with self.assertRaises(ValueError):
+                checkpoint.assemble_parts(root, root / "other.zip", parts, record["archive_sha256"])
+            self.assertFalse((root / "other.zip").exists())
+
 
 class Cursor:
     def __init__(self, allow_salary=False, error=1143):
