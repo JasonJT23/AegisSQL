@@ -94,9 +94,11 @@ docker compose -f configs/oceanbase.compose.yml up -d
 docker compose -f configs/oceanbase.compose.yml logs -f
 ```
 
-Wait for `boot success!`, then press Ctrl+C to leave the log viewer. The container keeps running. This official MINI test image binds the SQL port to `127.0.0.1:2881`; initialization can take several minutes. 
+Wait for `boot success!`, then press Ctrl+C to leave the log viewer. The container keeps running. This official MINI test image binds the SQL port to `127.0.0.1:2881`; initialization can take several minutes.
 
-When prompted, set a separate password for the restricted reader account. Run the following commands to create a three-row staff table and the reader account, then verify that the account can read names and departments but cannot access salary:
+Run the following commands. When the terminal displays `Demo reader password:`, set a separate password for the restricted reader account. The setup script creates a three-row staff table and the reader account, then verifies that the account can read names and departments but cannot access salary:
+
+
 
 ```bash
 read -rsp "Demo reader password: " AEGISSQL_OB_PASSWORD
@@ -117,7 +119,7 @@ Expected output:
 }
 ```
 
-The setup helper uses the tenant administrator only for initialization. It then connects as the reader, verifies access to names/departments, and checks that reading salary is denied by OceanBase. For an existing OceanBase instance or a different tenant, see [database setup](docs/DATABASE.md).
+The setup helper uses the tenant administrator only for initialization. For an existing OceanBase instance or a different tenant, see [database setup](docs/DATABASE.md).
 
 ### 3. Download the base and fine-tuned checkpoint
 
