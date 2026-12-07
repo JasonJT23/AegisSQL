@@ -48,9 +48,7 @@ Download the two RBAC JSON files from the repository root:
 hf download sharkiefff/RBAC-Text2SQL-Benchmark --repo-type dataset --include 'spider/column_level_rbac_dataset_spider_v3_no_sm.json' 'bird/column_level_rbac_dataset_bird_v3_no_sm.json' --local-dir data/rbac
 ```
 
-PIDG training has 2,458 examples in `data/pidg_train.jsonl`. The walkthrough uses a three-row database, not the full benchmark.
-
-The simulated dataset includes 560 templates, symbolic grants, Gold SQL, schema, and three synthetic fixtures. Validate with `python scripts/load_simulated_workload.py`; add `--execute` to import one fixture into a fresh OceanBase test namespace. See its [dataset guide](data/simulated_workload/README.md).
+PIDG training has 2,458 examples in `data/pidg_train.jsonl`.
 
 
 
