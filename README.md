@@ -128,7 +128,7 @@ hf download Qwen/Qwen2.5-Coder-7B-Instruct --local-dir assets/Qwen2.5-Coder-7B-I
 python scripts/download_checkpoint.py
 ```
 
-The [fine-tuned checkpoint](https://github.com/JasonJT23/AegisSQL/releases/tag/quick-test-v1) is available in Releases. The download script automatically downloads and combines the six archive parts, verifies their integrity, and installs the adapter in `assets/pidg-finetuned/`. The inference configuration already uses this path.
+The [fine-tuned checkpoint](https://github.com/JasonJT23/AegisSQL/releases/tag/quick-test-v1) is available in Releases. The download script automatically downloads and combines the six archive parts, verifies their integrity, and installs the adapter in `assets/pidg-finetuned/`.
 
 Use this checkpoint with the base model to run the example in Step 4. See [model details](docs/PIDG_MODELS.md) for offline installation and checkpoint details.
 
