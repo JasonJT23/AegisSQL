@@ -84,8 +84,7 @@ python -m pip install -e .
 ```
 
 ### 2. Set up OceanBase
-
-Start a local OceanBase instance to execute generated SQL and verify database permissions. When prompted, set a tenant administrator password for database initialization.
+Start a local OceanBase instance to execute generated SQL and verify database permissions. When the terminal displays `OceanBase tenant password:`, set a password for database initialization.
 
 ```bash
 read -rsp "OceanBase tenant password: " OB_TENANT_PASSWORD
